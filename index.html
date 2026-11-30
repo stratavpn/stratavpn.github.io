@@ -1,0 +1,1590 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VPN для телефона и ПК, который можно не выключать — Strata</title>
+<meta name="description" content="VPN для iPhone, Android, ПК и телевизора: банки и российские сайты работают напрямую. 3 дня за 30 ₽, тарифы от 199 ₽ в месяц, Family до 6 человек.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0B1413">
+<meta property="og:title" content="VPN для телефона и ПК, который можно не выключать — Strata">
+<meta property="og:description" content="Российские сайты — напрямую, остальное — через Strata. Одна ссылка на все устройства. Пробный период — 3 дня за 30 ₽.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://stratavpn.cc/">
+<meta property="og:url" content="https://stratavpn.cc/">
+<meta property="og:site_name" content="Strata VPN">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://stratavpn.cc/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Strata VPN — VPN, который можно не выключать">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="fonts/unbounded-cyrillic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d){d.classList.add("js");if(matchMedia("(prefers-reduced-motion: no-preference)").matches&&"IntersectionObserver" in window)d.classList.add("mo");})(document.documentElement);</script>
+<style>
+/* Fonts: self-hosted, no third-party requests */
+@font-face{font-family:"Unbounded Fallback";font-weight:700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold");size-adjust:130.53%;ascent-override:76.23%;descent-override:18.77%;line-gap-override:0%}
+@font-face{font-family:"Manrope Fallback";font-weight:500;src:local("Arial"),local("ArialMT"),local("Liberation Sans");size-adjust:102.49%;ascent-override:104.01%;descent-override:29.27%;line-gap-override:0%}
+@font-face{font-family:"Manrope Fallback";font-weight:700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold");size-adjust:98.88%;ascent-override:107.81%;descent-override:30.34%;line-gap-override:0%}
+@font-face{font-family:"JetBrains Mono Fallback";font-weight:500;src:local("Courier New"),local("CourierNewPSMT"),local("Liberation Mono");size-adjust:99.98%;ascent-override:102.02%;descent-override:30.01%;line-gap-override:0%}
+@font-face{font-family:Unbounded;font-weight:700;font-display:swap;src:url(fonts/unbounded-cyrillic-700-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Unbounded;font-weight:700;font-display:swap;src:url(fonts/unbounded-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+20BD,U+2122,U+2190-2199,U+2212}
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(fonts/manrope-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(fonts/manrope-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+20BD,U+2122,U+2190-2199,U+2212}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(fonts/manrope-cyrillic-700-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(fonts/manrope-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+20BD,U+2122,U+2190-2199,U+2212}
+@font-face{font-family:"JetBrains Mono";font-weight:500;font-display:swap;src:url(fonts/jetbrains-mono-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"JetBrains Mono";font-weight:500;font-display:swap;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+
+/* Tokens. The page is dark by design (like the reference studios); one light section for tariffs.
+   Contrast on --bg: --fg 17:1, --soft 9:1, --acc 11:1. On --paper: --ink 16:1, --ink-soft 8:1, --acc-l 5:1. */
+:root{
+  --bg:#0B1413; --bg2:#0F1C1A; --fg:#EEF7F4; --soft:#9DBDB4; --rule:#24403C; --acc:#2BD4B4; --acc-ink:#0B1413;
+  --paper:#E4EBE8; --ink:#0B1413; --ink-soft:#3F504D; --ink-rule:#B3C2BE; --acc-l:#0F6E5A;
+  --l1:#E3FAF4; --l2:#B5F0E2; --l3:#7FE5D0; --l4:#2BD4B4; --l5:#22B89C; --l6:#1B9A83; --l7:#157C6A; --l8:#0F5E51;
+  --ex:cubic-bezier(.16,1,.3,1); --ex-io:cubic-bezier(.87,0,.13,1);
+  --disp:Unbounded,"Unbounded Fallback",system-ui,sans-serif; --body:Manrope,"Manrope Fallback",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono","JetBrains Mono Fallback",ui-monospace,Menlo,monospace;
+  /* full-bleed like the reference studios: content runs edge to edge with a fixed gutter; reading width is limited per text block (ch) */
+  --g:clamp(16px,2.2vw,48px); --max:100000px;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0B1413}}
+:root[data-theme="dark"]{--bg:#0B1413}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--fg);font:500 1.0625rem/1.6 var(--body);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0}
+ol,ul{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.05;letter-spacing:-.03em;text-wrap:balance;overflow-wrap:break-word}
+p{text-wrap:pretty}
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:var(--g);top:-4rem;z-index:100;background:var(--acc);color:var(--acc-ink);padding:.75rem 1rem;border-radius:8px;font-weight:700}
+.skip:focus{top:.75rem}
+
+/* micro labels — mono, uppercase, as in the corners of Lebedev / Monolith / Armur */
+.mi{font:500 .8125rem/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:max(var(--g),env(safe-area-inset-left,0px)) max(var(--g),env(safe-area-inset-right,0px))}
+
+/* ↗ on links that leave the site (The Thirty7) */
+/* the arrow is glued to the last word with a narrow no-break space and stays inline, so it never wraps alone */
+/* links (Monolith): no underline, the colour turns green on hover. Inside text a link carries ↗, the cue that does not rely
+   on colour (WCAG 1.4.1); standalone links next to buttons (.lnk) carry no arrow */
+.out::after{content:"\00A0\00A0\00A0\00A0" / "";margin-left:.05em;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 11.5l7-7M5.5 4.5h6v6'/%3E%3C/svg%3E") right center/.72em .72em no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 11.5l7-7M5.5 4.5h6v6'/%3E%3C/svg%3E") right center/.72em .72em no-repeat}
+main :where(p,li) a:not([class])::after{content:"\00A0\00A0\00A0\00A0" / "";margin-left:.05em;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 11.5l7-7M5.5 4.5h6v6'/%3E%3C/svg%3E") right center/.72em .72em no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 11.5l7-7M5.5 4.5h6v6'/%3E%3C/svg%3E") right center/.72em .72em no-repeat}
+.lnk.out::after{content:none}
+:where(main) :where(p,li) a{color:var(--fg)}
+a{text-decoration:none;transition:color .4s ease}
+@media (hover:hover){main a:not(.btn,.dl,.bar-cta):hover,footer a:hover{color:var(--acc)}}
+
+/* ---------- header: name left, slash nav, one action (Thirty7 / Lebedev) ---------- */
+.bar{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top,0px);color:var(--fg);transition:transform .45s var(--ex),color .3s ease,background-color .3s ease}
+.bar .wrap{display:flex;align-items:center;gap:1rem clamp(.75rem,2.2vw,2rem);min-height:4.25rem}
+/* the logo and the button keep their size; only free space shrinks */
+.logo,.bar-cta{flex-shrink:0}.logo svg{flex:none}.bar nav ul{white-space:nowrap}
+.bar.solid{background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.bar[data-tone="light"]{color:var(--ink)}
+.bar[data-tone="light"].solid{background:color-mix(in srgb,var(--paper) 88%,transparent)}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;font:700 1.0625rem/1 var(--disp);letter-spacing:-.02em;min-height:44px}
+.logo svg{width:26px;height:26px}.logo svg.lk{width:auto;height:26px}
+.bar nav{margin-left:auto}
+.bar nav ul{display:flex;align-items:center}
+.bar nav li+li::before{content:"/" / "";margin:0 .7rem;opacity:.5}
+.bar nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+@media (hover:hover){.bar nav a:hover{color:var(--acc)}}
+@media (hover:hover){.bar[data-tone="light"] nav a:hover{color:var(--acc-l)}}
+.bar-cta{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border-radius:999px;background:var(--acc);color:var(--acc-ink);text-decoration:none;font-weight:700;white-space:nowrap}
+@media (hover:hover){.bar-cta:hover{background:var(--l3)}}
+.bar[data-tone="light"] .bar-cta{background:var(--ink);color:var(--paper)}
+@media (max-width:56em){.bar nav{display:none}.bar-cta{margin-left:auto}}
+/* phones: a Меню button replaces Открыть бота; it opens the links and the bot button as a panel (APG disclosure navigation) */
+.menu-t,.menu-go,.bar nav .nav-home{display:none}
+.bar nav .nav-home + li::before{content:none}
+@media (max-width:56em){
+  .bar .wrap{position:relative}
+  .menu-t:not([hidden]){display:inline-flex;align-items:center;justify-content:center;min-width:6.5rem;min-height:44px;margin-left:auto;padding:0 1.1rem;
+    border:1px solid currentColor;border-radius:999px;background:none;color:inherit;font:700 1rem/1 var(--body);cursor:pointer}
+  .menu-t:not([hidden]) ~ .bar-cta{display:none}
+  .bar.open,.bar.open[data-tone]{transform:none;background:var(--bg);color:var(--fg)}
+  .bar.open[data-tone="light"] .bar-cta{background:var(--acc);color:var(--acc-ink)}
+  .bar.open nav{display:block;position:absolute;left:0;right:0;top:100%;background:var(--bg);color:var(--fg);border-bottom:1px solid var(--rule);
+    padding:.25rem max(var(--g),env(safe-area-inset-right,0px)) 1.5rem max(var(--g),env(safe-area-inset-left,0px))}
+  .bar.open nav ul{flex-direction:column;align-items:stretch;white-space:normal}
+  .bar.open nav li+li::before{content:none}
+  .bar.open nav li+li{border-top:1px solid var(--rule)}
+  .bar.open nav li a{display:flex;min-height:3.5rem;font:700 1.375rem/1.2 var(--disp);letter-spacing:-.02em}
+  .bar.open nav li.nav-home{display:list-item}
+  .bar.open .menu-go{display:block;margin:1rem 0 0}
+  .bar.open .menu-go .bar-cta{display:flex;justify-content:center;min-height:3rem;margin:0}
+}
+.bar.away:not(:focus-within){transform:translateY(-101%)}
+/* very narrow screens or very large text: the button gets compact, the logo text stays */
+@media (max-width:22em){.bar .wrap{gap:.5rem}.bar-cta{padding:0 .8rem}}
+@media (max-width:20em){.bar-cta{font-size:.875rem;padding:0 .6rem}}
+
+/* ---------- hero: the brand in a capsule, the shield standing between STRATA and VPN (Q-Industrial "Industrial ◯ Coatings"),
+   then one heading, one line and one button (Onetech, IOH, Nota). Nothing overlaps the letters. ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;padding-top:calc(4.25rem + env(safe-area-inset-top,0px));overflow:clip;isolation:isolate;
+  --F:clamp(2.5rem, calc((min(100vw, var(--max)) - 2 * var(--g)) / 11.4), 13rem)}
+.cap{position:relative;flex:1 1 auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:calc(var(--F) * .3);
+  min-height:calc(var(--F) * 2.2);max-height:calc(var(--F) * 4.2);margin-top:clamp(.75rem,2.5vh,2rem);padding-inline:calc(var(--F) * .55)}
+.cap::before{content:"";position:absolute;inset:0;border:1px solid var(--rule);border-radius:999px;pointer-events:none}
+.w{font:700 var(--F)/.8 var(--disp);letter-spacing:-.03em;white-space:nowrap;margin:0;user-select:none}
+.w2{color:var(--acc)}
+.hero-obj{justify-self:center;width:calc(var(--F) * 1.45);pointer-events:none}
+.hero-obj svg{width:100%;height:auto;overflow:visible}
+.hero-obj .ly{transform-box:fill-box;transform:translateX(calc(var(--o) + (var(--sp,0) * var(--dir) + var(--px,0) * var(--k) * 6) * 1px))}
+.w .ch{display:inline-block}
+/* «Шов» (28.11.2026): STRATA is cut by the shield's middle seam, as in the logo.
+   Unbounded 700, line-height .8: cap top at .025em, baseline at .775em; the seam is 5.6% of the cap height at its middle. */
+.w1{padding-inline:.08em;margin-inline:-.08em;-webkit-mask:linear-gradient(#000 0 .379em,transparent .379em .421em,#000 .421em) no-repeat 0 0/100% 100%;mask:linear-gradient(#000 0 .379em,transparent .379em .421em,#000 .421em) no-repeat 0 0/100% 100%}
+.hw{display:inline-block}
+/* wires behind the capsule: many lines come in from the left, gather into the shield and fan out to open points on the right
+   (reference: cantor8.io threads, taken as an idea, not copied). Drawing only; it fades out before the heading and the button */
+.wires{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none;
+  -webkit-mask-image:linear-gradient(#000 0 52%,transparent 82%);mask-image:linear-gradient(#000 0 52%,transparent 82%)}
+@media print{.wires{display:none}}
+.cap-note{position:absolute;left:50%;bottom:calc(var(--F) * -.02);translate:-50% 50%;padding:0 .75rem;background:var(--bg);color:var(--soft);white-space:nowrap}
+:root{--hpb:clamp(1.25rem,3vh,2rem);--rhythm:clamp(5rem,12vw,10rem)}
+.hero-foot{position:relative;z-index:2;flex:1 0 auto;display:grid;align-content:end;gap:1.75rem var(--g);padding-block:clamp(2rem,6vh,4.5rem) calc(var(--hpb) + env(safe-area-inset-bottom,0px))}
+.hero h1{font-size:clamp(1.75rem,1.25rem + 1.9vw,3.25rem);max-width:14.8em;text-wrap:balance}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem;margin-top:2rem}
+.ar{display:inline-block;width:.85em;height:.85em;vertical-align:-.08em;margin-inline:.04em}
+.ar>svg{display:block;width:100%;height:100%}
+span.go:not(.roll){display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none}
+span.go>svg{display:block;width:100%;height:100%}
+.lnk>span.go,a>span.go.up{margin-left:.4em}
+.btn{display:inline-flex;align-items:center;gap:.75rem;min-height:3.5rem;padding:0 1.5rem;border-radius:999px;background:var(--acc);color:var(--acc-ink);font:700 1.0625rem/1 var(--body);text-decoration:none;transition:background-color .2s ease}
+/* on 360px phones the hero button was 3px too wide and broke onto two lines */
+@media (max-width:23.4375em){.btn{padding:0 1.125rem}}
+@media (max-width:21em){.btn{padding:0 .875rem;gap:.5rem;font-size:.9375rem}}
+@media (hover:hover){.btn:hover{background:var(--l3)}}
+.btn .go{transition:transform .45s var(--ex)}
+@media (hover:hover){.btn:hover .go{transform:translateX(5px)}}
+.lnk{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.note{color:var(--soft);font-size:.9375rem}
+.hero-act{display:flex;flex-direction:column;align-items:flex-start;gap:.75rem}
+.lead{margin-top:1rem;max-width:28.8em;color:var(--soft);font-size:clamp(1.0625rem,1.25vw,1.25rem)}
+@media (min-width:900px){
+  .hero-foot{grid-template-columns:minmax(0,1fr) auto;align-items:end}
+  .hero-act{align-items:flex-end;text-align:right}
+}
+/* phones and narrow tablets upright: STRATA across the top, the shield and VPN on the second line, a rounded panel instead of a pill */
+@media (max-width:699px){
+  .hero{min-height:auto;--F:calc((100vw - 2 * var(--g)) / 5.9)}
+  .hero-foot{flex:0 0 auto}
+  .cap{flex:0 0 auto;grid-template-columns:auto auto;justify-content:center;column-gap:calc(var(--F) * .4);grid-template-areas:"w1 w1" "obj w2";row-gap:calc(var(--F) * .3);
+    min-height:0;max-height:none;padding:calc(var(--F) * .45) calc(var(--F) * .4) calc(var(--F) * .55)}
+  .cap::before{border-radius:calc(var(--F) * .5)}
+  .w1{grid-area:w1;justify-self:center}
+  .w2{grid-area:w2;justify-self:start;align-self:center}
+  .hero-obj{grid-area:obj;justify-self:end;width:calc(var(--F) * 1.3)}
+  .cap-note{bottom:0}
+}
+/* upright tablets: the hero is only as tall as its content, no empty screen between the capsule and the heading */
+@media (orientation:portrait) and (min-width:700px){
+  .hero{min-height:auto}
+  :root{--hpb:1rem}
+  .hero-foot{flex:0 0 auto;padding-block:clamp(3rem,6vh,5rem) var(--hpb)}
+  .cap{flex:0 0 auto;min-height:calc(var(--F) * 2.6)}
+}
+/* short landscape screens (phones turned sideways): compact, the first screen may scroll */
+@media (max-height:560px) and (orientation:landscape){
+  .hero{min-height:auto;--F:min(calc((min(100vw, var(--max)) - 2 * var(--g)) / 11.4), 17svh)}
+  .cap{flex:0 0 auto;min-height:calc(var(--F) * 1.9)}
+  .hero-foot{padding-top:1.5rem;grid-template-columns:minmax(0,1fr) auto;align-items:end}
+  .hero-act{align-items:flex-end;text-align:right;padding-bottom:0}
+  .hero h1{font-size:clamp(1.5rem,1rem + 1.7vw,2.25rem)}
+  .lead{margin-top:.5rem}
+}
+
+/* ---------- section scaffolding ---------- */
+.sec{padding-block:var(--rhythm)}
+/* proximity: label sits close to its heading, the heading's text is farther, the next block farther still */
+.head{display:grid;grid-template-columns:minmax(0,1fr);margin-bottom:clamp(2.5rem,6vw,5rem)}
+.head .mi{color:var(--acc);margin-bottom:.75rem}
+.head .side{margin-top:1.5rem}
+@media (min-width:900px){.head{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:end;column-gap:var(--g)}.head .side{grid-column:2;grid-row:1 / span 2;align-self:end;margin-top:0}}
+.head h2{font-size:clamp(2.25rem,6vw,5.5rem);max-width:12.95em}
+.head .side{color:var(--soft);max-width:27.54em}
+.light{background:var(--paper);color:var(--ink)}
+.light .head .mi{color:var(--acc-l)}
+.light .head .side{color:var(--ink-soft)}
+
+/* ---------- manifesto: one statement per screen over a moving layered background (Bono) ---------- */
+.mf{position:relative;background:var(--bg2);overflow:clip}
+.mf-bg{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.mf-bg i{position:absolute;left:-10%;right:-10%;height:22%;border-radius:999px;filter:blur(70px);opacity:.38;transform:translateX(calc(var(--mp,0) * var(--k) * 1%))}
+.mf-bg i:nth-child(1){top:4%;background:var(--l3);--k:-16}
+.mf-bg i:nth-child(2){top:30%;background:var(--l4);--k:12}
+.mf-bg i:nth-child(3){top:56%;background:var(--l6);--k:-10}
+.mf-bg i:nth-child(4){top:80%;background:var(--l8);--k:18;opacity:.6}
+/* perf (CLS): the section grows when web fonts arrive; with top in % the blurred spots moved down and Chrome
+   counted it as a layout shift. Same places, but set by transform in container units: the layout box stays at top 0. */
+@supports (top:1cqh){
+  .mf-bg{container-type:size}
+  .mf-bg i:nth-child(n){top:0}
+  .mf-bg i{transform:translateY(var(--t)) translateX(calc(var(--mp,0) * var(--k) * 1%))}
+  .mf-bg i:nth-child(1){--t:4cqh}.mf-bg i:nth-child(2){--t:30cqh}.mf-bg i:nth-child(3){--t:56cqh}.mf-bg i:nth-child(4){--t:80cqh}
+}
+.mf-in{position:relative}
+.mf-top{display:flex;align-items:center;gap:1.5rem;padding-top:calc(var(--rhythm) - var(--hpb))}
+.mf.stick .mf-top{padding-top:max(5.25rem, calc(var(--rhythm) - var(--hpb)))}
+/* contrast (WCAG 1.4.3): the top line sits over the blurred spots; its brightest point is #3A685F (spot 1 at 38 %).
+   Accent #2BD4B4 gave 3.36:1 there, the pale strata green --l2 #B5F0E2 gives 4.96:1 (and 5.6:1 over spot 2) */
+.mf-top .mi{color:var(--l2)}
+.mf-prog{display:flex;gap:.5rem;flex:1;max-width:22rem}
+/* each line is a 24 px tall link to its rule (WCAG 2.5.8); the visible line stays 2 px */
+.mf-prog a{flex:1;display:flex;align-items:center;min-height:24px;min-width:32px;cursor:pointer}
+.mf-top{flex-wrap:wrap;row-gap:.5rem}
+.mf-prog i{flex:1;height:2px;background:var(--rule);position:relative;overflow:hidden;transition:height .3s var(--ex)}
+.mf-prog a:focus-visible i{height:4px}
+@media (hover:hover){.mf-prog a:hover i{height:4px}}
+.mf-prog i::after{content:"";position:absolute;inset:0;background:var(--acc);transform-origin:0 50%;transform:scaleX(var(--f,1))}
+/* 01 / 03 counter: digits roll like an odometer */
+.mf-count{color:var(--l2);white-space:nowrap;margin-left:auto}
+.mf-count .cur{display:inline-block;height:1.4em;overflow:hidden;vertical-align:top;color:var(--fg)}
+.mf-count .cur > span{display:flex;flex-direction:column;transform:translateY(calc(var(--idx,0) * -1.4em));transition:transform .6s var(--ex)}
+.mf-count i{font-style:normal;height:1.4em}
+.mf-item{display:grid;padding-block:clamp(3rem,8vw,6rem);border-bottom:1px solid var(--rule)}
+.mf-item:last-child{border-bottom:0;padding-bottom:clamp(5rem,10vw,8rem)}
+.mf-item .n{color:var(--acc);margin-bottom:1rem}
+.mf-item h3{font-size:clamp(2.25rem,6.4vw,6rem);max-width:13.88em;margin-bottom:clamp(2rem,5vw,3.5rem)}
+.mf-cols{display:grid;gap:1rem 2rem;color:var(--fg)}
+@media (min-width:900px){.mf-cols{grid-template-columns:repeat(2,minmax(0,1fr));margin-left:41.66%;max-width:52rem}}
+.mf-cols p{max-width:25.04em}
+.mf-cols p+p{color:var(--soft)}
+/* sticky mode, only with motion and enough height */
+.mo .mf.stick{height:calc(var(--count,3) * 100svh + 50svh)}
+.mo .mf.stick .mf-in{position:sticky;top:0;height:100svh;display:grid;grid-template-rows:auto 1fr}
+.mo .mf.stick .mf-list{position:relative}
+.mo .mf.stick .mf-item{position:absolute;inset:0;align-content:center;border:0;padding-block:2rem}
+/* Choreography of one statement (values from Lebedev's page transition: exit 0.52 s, enter 0.95 s, blur 14 px, expo-out).
+   Leaving: the whole statement fades and drifts away in the scroll direction (above the active one → up, below → down).
+   Entering: number, then the heading word by word from masks (Euphorixz up-word-text), then the two columns. */
+@media (prefers-reduced-motion: no-preference){
+  /* only opacity hides a statement (no visibility:hidden), so screen readers still find all three headings */
+  .mo .mf-item{opacity:0;pointer-events:none;filter:blur(10px);transform:translateY(calc(var(--pos,1) * 48px));
+    transition:opacity .52s var(--ex),filter .52s var(--ex),transform .52s var(--ex)}
+  .mo .mf-item.on{opacity:1;pointer-events:auto;filter:none;transform:none;transition:opacity .3s ease,filter .3s ease,transform .95s var(--ex)}
+  .mo .mf-item .n{overflow:hidden}
+  .mo .mf-item .n > span{display:inline-block;transform:translateY(110%);transition:transform 0s .52s}
+  .mo .mf-item.on .n > span{transform:none;transition:transform .8s var(--ex) .05s}
+  .mo .mf .wd{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+  .mo .mf .wd > span{display:inline-block;transform:translateY(110%);transition:transform 0s .52s}
+  .mo .mf-item.on .wd > span{transform:none;transition:transform .95s var(--ex) calc(.12s + var(--w) * .05s)}
+  .mo .mf-item .mf-cols p{opacity:0;filter:blur(14px);transform:translateY(22px);transition:opacity 0s .52s,filter 0s .52s,transform 0s .52s}
+  .mo .mf-item.on .mf-cols p{opacity:1;filter:none;transform:none;transition:opacity .95s var(--ex) .4s,filter .95s var(--ex) .4s,transform .95s var(--ex) .4s}
+  .mo .mf-item.on .mf-cols p + p{transition-delay:.52s}
+  /* while a statement is on screen its heading drifts a little with the scroll (Bono: the text keeps breathing) */
+  .mo .mf.stick .mf-item h3{translate:0 calc(var(--drift,0) * 1px)}
+  /* the blurred layers behind shift with every statement */
+  .mo .mf-bg i{transition:translate 1.2s var(--ex)}
+  .mo .mf-bg i:nth-child(odd){translate:0 calc(var(--idx,0) * 7%)}
+  .mo .mf-bg i:nth-child(even){translate:0 calc(var(--idx,0) * -5%)}
+}
+
+/* ---------- steps: numbered rows /1 /2 /3 (The Thirty7 "How we work") ---------- */
+.rows{border-top:1px solid var(--rule)}
+.r .n{margin-bottom:.5rem}
+.r h3{margin-bottom:1rem}
+@media (min-width:900px){.r .n,.r h3{margin-bottom:0}}
+.r{display:grid;gap:0 2rem;padding-block:clamp(1.5rem,3.4vw,2.75rem);border-bottom:1px solid var(--rule);position:relative}
+@media (min-width:900px){.r{grid-template-columns:minmax(0,2fr) minmax(0,5fr) minmax(0,5fr);align-items:baseline}}
+.r .n{font:700 clamp(1.5rem,3vw,2.75rem)/1 var(--disp);color:var(--acc);letter-spacing:-.04em}
+.r h3{font-size:clamp(1.5rem,3.2vw,3rem)}
+.r p{color:var(--soft);max-width:28.8em}
+.r p a{color:var(--fg)}
+
+/* ---------- device list: rows invert on hover like Lebedev's project list ---------- */
+.list{border-top:1px solid var(--rule)}
+.list details{border-bottom:1px solid var(--rule)}
+.list summary{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.25rem 2rem;align-items:baseline;padding:1.1rem .75rem;cursor:pointer;list-style:none;isolation:isolate;transition:color .45s var(--ex)}
+.list summary::-webkit-details-marker{display:none}
+@media (min-width:900px){.list summary{grid-template-columns:minmax(0,4fr) minmax(0,6fr) auto}}
+/* the row turns over on hover and focus (Lebedev project list) */
+.list summary::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--fg);transform:scaleY(0);transform-origin:50% 100%;transition:transform .45s var(--ex)}
+.list summary:focus-visible{color:var(--bg)}
+@media (hover:hover){.list summary:hover{color:var(--bg)}}
+.list summary:focus-visible::before{transform:none}
+@media (hover:hover){.list summary:hover::before{transform:none}}
+.list summary:focus-visible{outline-offset:-2px}
+.list summary b{font:700 clamp(1.125rem,2vw,1.6rem)/1.2 var(--disp);letter-spacing:-.02em}
+.list summary span{color:var(--soft);transition:color .45s var(--ex)}
+.list summary:focus-visible span{color:var(--bg)}
+@media (hover:hover){.list summary:hover span{color:var(--bg)}}
+.list .g-t{display:inline-flex;align-items:center;gap:.6rem;color:var(--acc);white-space:nowrap}
+.list summary:focus-visible .g-t{color:var(--bg)}
+@media (hover:hover){.list summary:hover .g-t{color:var(--bg)}}
+.list .pm{position:relative;width:12px;height:12px;display:inline-block}
+.list .pm::before,.list .pm::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:currentColor;transition:transform .45s var(--ex)}
+.list .pm::after{transform:rotate(90deg)}
+.list details[open] .pm::after{transform:rotate(0)}
+@media (max-width:899px){.list summary span:not(.mi){grid-column:1 / -1;order:3}}
+.guide{display:grid;gap:1.5rem;padding:.5rem .75rem 2rem;max-width:52rem}
+@media (min-width:900px){.guide{margin-left:calc(40% - .75rem * .4)}}
+.guide ol{list-style:none;counter-reset:g;display:grid;gap:.75rem;max-width:45.07em}
+.guide li{counter-increment:g;display:grid;grid-template-columns:2.5rem minmax(0,1fr);color:var(--soft)}
+.guide li::before{content:"/" counter(g);font:500 .8125rem/1.9 var(--mono);color:var(--acc)}
+.guide .g-act{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem}
+.guide li b{color:var(--fg)}
+@media (prefers-reduced-motion: no-preference){
+  .list details[open] .guide{animation:open .6s var(--ex) both}
+  /* the panel grows and shrinks smoothly instead of jumping (Chrome/Edge 131+, Safari 18.4+); other browsers open it instantly */
+  @supports (interpolate-size: allow-keywords){
+    .list,.faq{interpolate-size:allow-keywords}
+    .list details::details-content,.faq details::details-content{block-size:0;overflow:clip;transition:block-size .55s var(--ex),content-visibility .55s allow-discrete}
+    .list details[open]::details-content,.faq details[open]::details-content{block-size:auto}
+  }
+}
+
+/* ---------- tariffs: light section, two tables ---------- */
+.plans{display:grid;gap:var(--g)}
+@media (min-width:1100px){.plans{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.plan{display:flex;flex-direction:column;gap:1.5rem;border-top:2px solid var(--ink);padding-top:1.5rem}
+.plan-h{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.plan h3{font-size:clamp(1.75rem,3.4vw,3rem)}
+.plan-h .mi{color:var(--ink-soft);text-align:right}
+.plan > p{color:var(--ink-soft)}
+.price li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.15rem 1rem;padding-block:1rem;border-bottom:1px solid var(--ink-rule)}
+.price b{font:700 clamp(1.25rem,2vw,1.6rem)/1.1 var(--disp);letter-spacing:-.02em;text-align:right;white-space:nowrap}
+.price .per{grid-column:1 / -1;color:var(--ink-soft);font-size:.9375rem}
+.price s{color:var(--ink-soft);font-size:.9375rem;margin-right:.5rem;font-family:var(--body);font-weight:500;letter-spacing:0}
+.plan .btn{align-self:flex-start;background:var(--ink);color:var(--paper);margin-top:auto}
+@media (hover:hover){.plan .btn:hover{background:var(--acc-l)}}
+/* sidenote card (Monolith) */
+.notes{display:grid;gap:var(--g);margin-top:clamp(2.5rem,6vw,4rem)}
+@media (min-width:900px){.notes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.side-note a{color:var(--paper)}
+@media (hover:hover){.light a.lnk:hover{color:var(--acc-l)}}
+.side-note{background:var(--ink);color:var(--paper);border-radius:6px;padding:1.25rem 1.5rem}
+.side-note .mi{display:flex;justify-content:space-between;color:var(--l3);margin-bottom:.5rem}
+
+/* ---------- renewal + friends ---------- */
+.two{display:grid;gap:clamp(3rem,7vw,6rem)}
+@media (min-width:900px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.two h3{font-size:clamp(1.5rem,2.6vw,2.25rem);margin-bottom:1.5rem}
+.steps li{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:1rem;padding-block:1rem;border-top:1px solid var(--rule)}
+.steps .mi{color:var(--acc);padding-top:.2rem}
+.steps p{color:var(--soft);max-width:37.56em}
+.ladder span{max-width:32.55em}
+.steps li{max-width:calc(60ch + 4rem)}
+.steps b{display:block;color:var(--fg);margin-bottom:.15rem}
+.steps b.k{display:inline;margin:0}
+.ladder li{display:grid;grid-template-columns:minmax(6.5rem,auto) minmax(0,1fr);gap:1rem;align-items:baseline;padding-block:1rem;border-top:1px solid var(--rule)}
+.ladder b{font:700 1.25rem/1.1 var(--disp);letter-spacing:-.02em;color:var(--acc)}
+.ladder span{color:var(--soft)}
+.fine{margin-top:1.25rem;color:var(--soft);font-size:.9375rem;max-width:32.55em}
+
+/* ---------- FAQ: accordion rows with a plus (The Thirty7) ---------- */
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{display:grid;grid-template-columns:3.5rem minmax(0,1fr) 2rem;align-items:baseline;gap:1rem;padding-block:1.4rem;cursor:pointer;list-style:none;font:700 clamp(1.125rem,2vw,1.6rem)/1.25 var(--disp);letter-spacing:-.02em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .mi{color:var(--acc);font-weight:500;letter-spacing:.06em}
+.faq summary .pm{position:relative;width:18px;height:18px;align-self:center;justify-self:end}
+.faq summary .pm::before,.faq summary .pm::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:currentColor;transition:transform .45s var(--ex)}
+.faq summary .pm::after{transform:rotate(90deg)}
+.faq details[open] summary .pm::after{transform:rotate(0)}
+@media (hover:hover){.faq summary:hover{color:var(--acc)}}
+.faq .a{padding:0 0 1.75rem calc(3.5rem + 1rem);color:var(--soft);max-width:calc(60ch + 4.5rem)}
+.faq .a ol,.faq .a ul{list-style:decimal;padding-left:1.25rem;display:grid;gap:.35rem}
+.faq .a ul{list-style:disc}
+.faq .a a{color:var(--fg);padding-block:.15em}
+.faq .a b{color:var(--fg)}
+.faq .a p+ul,.faq .a ul+p{margin-top:.5rem}
+.faq .a p+p{margin-top:.75rem}
+@media (max-width:600px){.faq summary{grid-template-columns:2.5rem minmax(0,1fr) 1.5rem}.faq .a{padding-left:0}}
+@media (prefers-reduced-motion: no-preference){.faq details[open] .a{animation:open .6s var(--ex) both}@keyframes open{from{opacity:.001;transform:translateY(-8px)}}}
+
+/* ---------- privacy facts ---------- */
+.facts3{display:grid;gap:0;border-top:1px solid var(--rule)}
+@media (min-width:900px){.facts3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.facts3 li{padding:2rem 0;border-bottom:1px solid var(--rule)}
+@media (min-width:900px){.facts3 li{padding:2rem var(--g) 2rem 0;border-bottom:0}.facts3 li+li{border-left:1px solid var(--rule);padding-left:var(--g)}}
+.facts3 .mi{color:var(--acc)}
+.facts3 h3{font-size:clamp(1.25rem,2vw,1.6rem);margin:.5rem 0 1rem}
+.facts3 p{color:var(--soft)}
+/* four columns for "what is in one subscription"; 2 × 2 on tablets */
+@media (min-width:700px) and (max-width:1099px){
+  .facts3.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .facts3.four > li{padding:2rem var(--g) 2rem 0;border-bottom:1px solid var(--rule);border-left:0}
+  .facts3.four > li:nth-child(even){border-left:1px solid var(--rule);padding-left:var(--g)}
+}
+@media (min-width:1100px){.facts3.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* side by side, the number, the heading and the text of each fact share rows: a heading on three lines no longer pushes its text below the others */
+@supports (grid-template-rows:subgrid){
+  @media (min-width:700px){.facts3.four > li{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start}}
+}
+
+/* ---------- closing: one huge accent line (Armur "Your one stop") ---------- */
+.end{padding-block:0 clamp(3rem,6vw,5rem);overflow:clip}
+.end .mi{color:var(--acc)}
+.big{font:700 clamp(3rem,13vw,13rem)/.9 var(--disp);letter-spacing:-.05em;color:var(--acc);margin-top:1rem;transform:translateY(calc(var(--rise,0) * 1%))}
+.end-row{display:grid;gap:1.5rem var(--g);margin-top:clamp(2rem,5vw,4rem);align-items:end}
+@media (min-width:900px){.end-row{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+/* from 900 to 1399 the 5fr column is narrower than the button and the link together (545px), so the CTA takes its own width
+   and keeps one row, its link ending on the right content edge; from 1400 the button starts on the grid line as before */
+@media (min-width:900px) and (max-width:1399.98px){.end-row{grid-template-columns:minmax(0,1fr) auto}}
+.end-row p{color:var(--soft);max-width:27.54em}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--rule)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 2rem;padding-block:1.5rem calc(1.5rem + env(safe-area-inset-bottom,0px));color:var(--soft)}
+footer ul{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+footer a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+/* in the monospaced font © sits in a full-width cell, so no space after it — only a small gap */
+footer .cr{margin-right:.2em}
+footer .docs{flex-basis:100%;font-size:.75rem}
+footer .docs a{min-height:32px}
+
+
+/* ---------- floating trial card: appears after the first screen, steps aside over tariffs, the final call and the footer
+   (Oxi One "Add to cart" card, Hungry Tiger corner buttons). Never covers focus: scroll-padding + it yields to focus. ---------- */
+.dock{position:fixed;z-index:40;right:max(var(--g),env(safe-area-inset-right,0px));bottom:calc(var(--g) + env(safe-area-inset-bottom,0px));
+  width:min(21rem,calc(100vw - 2 * var(--g)));display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.75rem 1rem;align-items:center;
+  padding:1rem 1rem 1rem 1.25rem;border:1px solid var(--rule);border-radius:16px;background:color-mix(in srgb,var(--bg2) 92%,transparent);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 18px 40px rgba(0,0,0,.35);
+  visibility:hidden;opacity:0;transform:translateY(16px);transition:opacity .45s var(--ex),transform .45s var(--ex),visibility 0s .45s}
+.dock[hidden]{display:none}
+.dock.show{visibility:visible;opacity:1;transform:none;transition:opacity .45s var(--ex),transform .45s var(--ex),visibility 0s}
+.dock .mi{color:var(--acc)}
+.dock b{display:block;font:700 1.25rem/1.15 var(--disp);letter-spacing:-.02em;margin-top:.25rem}
+.dock .btn{grid-column:1 / -1;justify-content:space-between;min-height:3rem;width:100%}
+.dock-x{align-self:start;display:grid;place-items:center;width:44px;height:44px;margin:-.5rem -.5rem 0 0;border:0;border-radius:999px;background:none;color:var(--soft);font:500 1.25rem/1 var(--body);cursor:pointer}
+@media (hover:hover){.dock-x:hover{color:var(--fg);background:rgba(255,255,255,.06)}}
+.dock .dk-s{display:none}
+@media (max-width:699px){
+  /* phones: a thin bar along the bottom edge */
+  .dock{left:0;right:0;bottom:0;width:auto;grid-template-columns:minmax(0,1fr) auto auto;gap:.5rem;border-radius:0;border-width:1px 0 0;
+    padding:.5rem max(var(--g),env(safe-area-inset-right,0px)) calc(.5rem + env(safe-area-inset-bottom,0px)) max(var(--g),env(safe-area-inset-left,0px));box-shadow:none}
+  .dock .mi{display:none}
+  /* one line: the button carries the offer itself, plus a close button */
+  .dock{grid-template-columns:minmax(0,1fr) auto}
+  .dock > p,.dock .dk-l{display:none}
+  .dock .dk-s{display:inline}
+  .dock .btn{justify-content:center;width:100%}
+  .dock-x{order:3}
+  .dock .btn{grid-column:auto;min-height:44px;width:auto;padding:0 1rem;font-size:.9375rem}
+  .dock-x{margin:0}
+}
+/* desktop (design review 28.11.2026): the card covered text, so it is one pill button with a close mark */
+@media (min-width:700px){
+  .dock{width:auto;grid-template-columns:auto auto;gap:.25rem;padding:.375rem .375rem .375rem .375rem;border-radius:999px}
+  .dock > p,.dock .dk-l{display:none}
+  .dock .dk-s{display:inline}
+  .dock .btn{grid-column:auto;min-height:3rem;width:auto;gap:.75rem}
+  .dock-x{align-self:center;margin:0}
+}
+/* focus under the card: it gets out of the way at once, not after a fade (WCAG 2.4.11) */
+.dock.yield{transition:none;visibility:hidden;opacity:0}
+@media print{.dock{display:none}}
+
+/* per-person price — the main argument of the family plan, set large (Bolotin 2008: concrete facts) */
+.plan-key{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem .75rem;padding:1rem 0;border-bottom:1px solid var(--ink-rule)}
+.plan-key b{font:700 clamp(2.5rem,5vw,4rem)/1 var(--disp);letter-spacing:-.04em;color:var(--acc-l)}
+.plan-key span{color:var(--ink-soft);max-width:13.77em}
+.plan-act{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;margin-top:auto}
+.plan-act .btn{margin-top:0}
+.plan .lnk{color:var(--ink)}
+/* every card has the same four parts (head, key price, price list, buttons); from three columns on, a subgrid
+   lines them up across the row, so a longer caption in one card no longer shifts the others (owner, 15.11.2026) */
+@media (min-width:1100px){
+  .plans{grid-template-rows:repeat(4,auto);row-gap:0}
+  .plan{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:1.5rem}
+}
+.plan-key{flex-direction:column;align-items:flex-start;flex-wrap:nowrap}
+.plan-key span{max-width:none}
+
+/* ---------- motion (only when the visitor allows it; the script adds .mo) ---------- */
+@media (prefers-reduced-motion: no-preference){
+  /* page enter — Lebedev page transition: blur 14px, y 22px → 0, 0.95 s, expo-out */
+  .mo .enter{animation:enter .95s var(--ex) both}
+  @keyframes enter{from{opacity:.001;filter:blur(14px);transform:translateY(22px)}}
+  /* First screen, one orchestrated moment of ~1.8 s (values from the reference sites):
+     0.00  capsule draws out from the centre (Q-Industrial frame)
+     0.10  STRATA and VPN rise letter by letter from the baseline (Monolith wordmark), the two words parting slightly (Q-Industrial)
+     0.30  the shield assembles from its eight layers sliding in from both sides — the brand idea, "strata"
+     0.55  the heading sharpens out of a blur word by word (The Thirty7), then the line and the button (Lebedev enter: blur 14, y 22, .95 s)
+     0.90  "Работаем с 2022 года" types itself in with a scramble (Lebedev / NŌTA)
+     after: pointer tilts the layers on desktop (Kieran Clarke / Monolith follow the cursor), scroll fans them out (Armur, Thirty7) */
+  .mo .hero-foot .enter:nth-child(2){animation-delay:1s}
+  .mo .cap::before{animation:capdraw 1.3s var(--ex) both}
+  /* plain rectangle clip: rounding it would cut the corners of the phone version's rounded panel */
+  @keyframes capdraw{from{clip-path:inset(-2px 50% -2px 50%)}to{clip-path:inset(-2px 0 -2px 0)}}
+  .mo .w{overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+  .mo .w .ch{animation:chrise 1.1s var(--ex) both;animation-delay:calc(.1s + var(--c) * .045s)}
+  @keyframes chrise{from{transform:translateY(108%)}}
+  .mo .w1{animation:part1 1.3s var(--ex) .1s both}
+  .mo .w2{animation:part2 1.3s var(--ex) .1s both}
+  @keyframes part1{from{transform:translateX(calc(var(--F) * .45))}}
+  @keyframes part2{from{transform:translateX(calc(var(--F) * -.45))}}
+  .mo .hero-obj .ly{animation:layin 1s var(--ex) both;animation-delay:calc(.3s + var(--l) * .05s);transition:transform .25s linear}
+  @keyframes layin{from{translate:calc(var(--dir) * 90px) 0;opacity:.001}}
+  .mo .hero-obj{animation:obj 1.3s var(--ex) .25s backwards;transition:rotate .6s var(--ex);rotate:calc(var(--px,0) * 3deg + var(--hp,0) * -8deg)}
+  @keyframes obj{from{transform:scale(.92)}}
+  .mo .hw{animation:hw .7s var(--ex) both;animation-delay:calc(.2s + var(--h) * .05s)}
+  @keyframes hw{from{opacity:.001;filter:blur(14px);transform:translateY(.25em)}}
+  .mo .hero-foot .enter:first-child{animation:none}
+  .mo .hero-foot .lead{animation:enter .8s var(--ex) .4s both}
+  .mo .cap-note{animation:noteIn .5s ease .4s both}
+  @keyframes noteIn{from{opacity:0}}
+  /* phones (owner, 08.11.2026): the heading, the line under it and the button only fade in and rise, without the blur.
+     A blur is repainted on the main thread every frame (Lighthouse "non-composited animations"); opacity and transform
+     run on the compositor, so the entrance is smooth on slow phones and the first screen settles sooner. */
+  @media (max-width:699px){
+    .mo .enter,.mo .hero-foot .lead{animation-name:enterm}
+    .mo .hw{animation-name:hwm}
+  }
+  @keyframes enterm{from{opacity:.001;transform:translateY(22px)}}
+  @keyframes hwm{from{opacity:.001;transform:translateY(.25em)}}
+  /* scroll: the words drift apart a little more and the shield layers fan out */
+  .w1{translate:calc(var(--hp,0) * var(--F) * -.35) 0}
+  .w2{translate:calc(var(--hp,0) * var(--F) * .35) 0}
+  /* blocks enter the same way as the page (Lebedev values) */
+  .mo .rv{opacity:.001;filter:blur(14px);transform:translateY(22px);transition:opacity .95s var(--ex) var(--d,0s),filter .95s var(--ex) var(--d,0s),transform .95s var(--ex) var(--d,0s)}
+  .mo .rv.in{opacity:1;filter:none;transform:none}
+}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{.bar,.mf-bg{display:none}.hw,.w .ch,.hero-obj .ly{animation:none!important;opacity:1!important;filter:none!important;transform:none!important;translate:none!important}.mo .rv{opacity:1!important;filter:none!important;transform:none!important}}
+
+/* ---------- audit 28.10 ---------- */
+/* 320px phones: two long headings were 6px wider than the column (WCAG 1.4.10) */
+@media (max-width:22em){.faq summary{grid-template-columns:2.5rem minmax(0,1fr) 1.5rem;gap:.75rem}}
+@media (max-width:22em){.head h2,.mf-item h3{font-size:2.125rem}}
+/* Windows high contrast: fills are removed, so buttons get an outline-colour border to keep their shape (WCAG 1.4.11) */
+@media (forced-colors:active){.btn,.bar-cta,.dock a{border:1px solid ButtonText}}
+/* short viewports — phones sideways, 200–400% zoom: the fixed bar and the dock took up to half the screen (WCAG 1.4.10).
+   The bar scrolls away with the page, the dock is hidden; the same button sits in the first screen and at the end */
+@media (max-height:30em){.bar{position:absolute}.dock{display:none}}
+
+/* menu links roll, as on kieran-clarke.com: two copies of the word in a clipped line. On hover even letters roll up and odd
+   letters roll down at the same time, 0.6 s ease-out; nothing happens on hover out, the next hover starts again from the top. */
+.roll{position:relative;display:inline-block;overflow:hidden;vertical-align:middle;line-height:1.4;margin-block:-.1em}
+.roll .rl{display:block;white-space:pre}
+.roll .rl i{display:inline-block;font-style:normal}
+.roll .rl + .rl{position:absolute;left:0;top:0;display:none}
+@media (prefers-reduced-motion: no-preference){
+  .roll .rl + .rl{display:block}
+  .roll .rl + .rl i:nth-child(odd){transform:translateY(100%)}
+  .roll .rl + .rl i:nth-child(even){transform:translateY(-100%)}
+  .roll.go .rl i{transition:transform .6s cubic-bezier(.5,1,.89,1)}
+  .roll.go .rl:first-child i:nth-child(odd){transform:translateY(-100%)}
+  .roll.go .rl:first-child i:nth-child(even){transform:translateY(100%)}
+  .roll.go .rl + .rl i{transform:none}
+}
+.bar nav a[data-roll]:not([aria-current]):hover,.more a[data-roll]:hover{color:var(--fg)}
+
+/* «Чем Strata отличается» (v6): one pinned screen, the rule changes with the scroll inside its own section */
+.rules{position:relative;border-top:1px solid var(--rule)}
+.rules .pin{padding-block:var(--rhythm)}
+.rules .head .mi,.rules .head h2{grid-column:1}
+.rules .head h2{max-width:none}
+.rules-list{display:grid;border-top:1px solid var(--rule)}
+.rule{display:grid;gap:.75rem 2rem;padding-block:clamp(1.75rem,4vw,2.5rem);border-bottom:1px solid var(--rule)}
+.rule .n{color:var(--acc)}
+.rule h3{font-size:clamp(1.75rem,1.15rem + 2.6vw,3.5rem);max-width:14ch}
+.rule h3 em{font-style:normal;color:var(--acc)}
+.rule p{color:var(--soft);max-width:46ch}
+@media (min-width:900px){.rule{grid-template-columns:5rem minmax(0,7fr) minmax(0,5fr);align-items:start}.rule p{padding-top:.4rem}}
+.rules-prog{display:none;gap:.5rem;margin-top:2.5rem;max-width:22rem}
+.rules-prog span{flex:1;display:flex;align-items:center;min-height:24px}
+.rules-prog i{flex:1;height:2px;background:var(--rule);position:relative;overflow:hidden}
+.rules-prog i::after{content:"";position:absolute;inset:0;background:var(--acc);transform:scaleX(var(--f,0));transform-origin:0 50%}
+@media (min-width:900px) and (min-height:640px) and (prefers-reduced-motion: no-preference){
+  .js .rules{height:250svh}
+  .js .rules .pin{position:sticky;top:0;height:100svh;display:grid;align-content:center;padding-block:5rem 2rem}
+  .js .rules .head{margin-bottom:clamp(1.5rem,4vh,3rem)}
+  .js .rules-list{border:0}
+  .js .rule{grid-area:1/1;border:0;opacity:0;transform:translateY(24px);transition:opacity .45s cubic-bezier(.23,1,.32,1),transform .45s cubic-bezier(.23,1,.32,1);pointer-events:none}
+  .js .rule.on{opacity:1;transform:none;pointer-events:auto}
+  .js .rules-prog{display:flex}
+}
+@media print{.rules{height:auto!important}.rules .pin{position:static!important;height:auto!important}.rule{opacity:1!important;transform:none!important;grid-area:auto!important}}
+.cap .w{padding-inline:.04em .1em;margin-inline:-.04em -.1em}
+.more{margin-top:1.75rem}
+
+/* ================= redesign «Р» (25.11.2026): everything below is new; hero, rules, closing line and footer are v5/v6 ================= */
+:root{--eo:cubic-bezier(.23,1,.32,1);--r2:20px}
+.btn{transition:background-color .2s ease,transform .16s var(--eo)}
+.btn:active,.bar-cta:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.btn:hover .go,.lnk:hover .go{transform:translateX(4px)}}
+.go{display:inline-block;transition:transform .2s var(--eo)}
+
+/* ---- #why: bento of product-UI cards (Vucko bento, nym.com soft gradient grounds) ---- */
+.bento{display:grid;gap:clamp(12px,1.1vw,20px)}
+@media (min-width:760px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px){.bento{grid-template-columns:repeat(12,minmax(0,1fr))}.bc-fam,.bc-sup{grid-column:span 7}.bc-geo,.bc-trf{grid-column:span 5}}
+.bc{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--rule);border-radius:var(--r2);overflow:hidden;background:var(--bg2)}
+.bc-v{position:relative;height:clamp(15rem,21vw,21rem);display:grid;place-items:center;overflow:hidden;isolation:isolate;
+  background:radial-gradient(110% 85% at 50% 110%,color-mix(in srgb,var(--l4) 30%,transparent),transparent 62%),
+             radial-gradient(70% 60% at 10% 0%,color-mix(in srgb,var(--l7) 38%,transparent),transparent 70%),#0D1917}
+.bc-v::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;
+  background:repeating-linear-gradient(180deg,transparent 0 11px,color-mix(in srgb,var(--l3) 10%,transparent) 11px 12px);mask:linear-gradient(transparent 40%,#000)}
+.bc-geo .bc-v{background:radial-gradient(80% 80% at 70% 20%,color-mix(in srgb,var(--l5) 26%,transparent),transparent 70%),#0D1917}
+.bc-trf .bc-v{background:radial-gradient(90% 70% at 20% 100%,color-mix(in srgb,var(--l3) 24%,transparent),transparent 65%),#0D1917}
+.bc-t{display:grid;gap:.4rem;align-content:start;padding:clamp(1.25rem,2vw,1.75rem)}
+.bc-t h3{font-size:clamp(1.25rem,1rem + 1vw,1.75rem)}
+.bc-t p:last-child{color:var(--soft);max-width:30.05em}
+.bc-t a{color:var(--fg)}
+.v-traf,.v-sup{width:100%;display:grid;place-items:center}
+/* family: six keys, five device slots each */
+.v-fam{display:grid;gap:1rem;justify-items:center;width:min(100% - 2rem,34rem)}
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;width:100%}
+.key{display:grid;gap:.6rem;padding:.75rem .8rem;border-radius:12px;background:color-mix(in srgb,var(--bg) 82%,transparent);border:1px solid var(--rule)}
+.key .mi{font-size:.6875rem;color:var(--soft)}
+.key.me{border-color:var(--acc)}.key.me .mi{color:var(--acc)}
+.key .dots{display:flex;gap:5px}
+.key .dots i{width:9px;height:9px;border-radius:50%;background:var(--rule)}
+.key.me .dots i{background:var(--acc)}
+.eq{font:500 .8125rem/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.eq b{color:var(--fg);font-weight:500}
+/* location: the app's list of the server countries; the selection walks down it */
+.v-loc{width:100%;display:grid;place-items:center}
+.v-loc .card{width:min(100% - 2rem,17rem);padding:1rem;border-radius:16px;background:color-mix(in srgb,var(--bg) 85%,transparent);border:1px solid var(--rule)}
+.v-loc .card > .mi{font-size:.6875rem;color:var(--soft);margin-bottom:.6rem}
+.v-loc{--rh:2.4rem}
+.v-loc .win{position:relative;height:calc(var(--rh) * 4);overflow:hidden;
+  -webkit-mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent)}
+.v-loc ul{position:relative;display:grid}
+.v-loc li{position:relative;z-index:1;display:flex;align-items:center;gap:.75rem;height:var(--rh);padding:0 .6rem;font-weight:700;font-size:.9375rem}
+.v-loc .fl{display:grid;place-items:center;width:1.9rem;height:1.4rem;border-radius:5px;background:var(--bg3,#132623);border:1px solid var(--rule);font-size:.625rem;color:var(--soft)}
+.v-loc .sel{position:absolute;left:0;right:0;top:var(--rh);height:var(--rh);border-radius:10px;border:1px solid var(--acc);background:color-mix(in srgb,var(--acc) 14%,transparent)}
+@media (prefers-reduced-motion: no-preference){
+  .mo .v-loc ul{animation:loc 10.5s var(--eo) infinite}
+  @keyframes loc{0%,11.43%{transform:none}14.29%,25.71%{transform:translateY(calc(var(--rh) * -1))}28.57%,40%{transform:translateY(calc(var(--rh) * -2))}42.86%,54.29%{transform:translateY(calc(var(--rh) * -3))}57.14%,68.57%{transform:translateY(calc(var(--rh) * -4))}71.43%,82.86%{transform:translateY(calc(var(--rh) * -5))}85.71%,97.14%{transform:translateY(calc(var(--rh) * -6))}100%{transform:translateY(calc(var(--rh) * -7))}}
+}
+/* traffic: usage bars, no ceiling */
+.v-traf .card{width:min(100% - 2rem,22rem);padding:1rem 1.1rem 1.1rem;border-radius:16px;background:color-mix(in srgb,var(--bg) 85%,transparent);border:1px solid var(--rule)}
+.v-traf .row{display:flex;justify-content:space-between;gap:1rem}
+.v-traf .mi{font-size:.6875rem;color:var(--soft)}.v-traf .acc{color:var(--acc)}
+.v-traf .inf{font:700 3rem/1 var(--disp);letter-spacing:-.04em;margin:.6rem 0 1rem}
+.v-traf .inf span{font-size:1rem;color:var(--soft);letter-spacing:0}
+.bars{display:flex;align-items:flex-end;gap:5px;height:5.5rem}
+.bars i{flex:1;height:var(--h);border-radius:3px 3px 1px 1px;background:linear-gradient(var(--l3),var(--l7));transform-origin:50% 100%}
+/* support: a short dialogue */
+.v-sup .chat{width:min(100% - 2rem,28rem);display:grid;gap:.6rem;padding:1rem;border-radius:16px;background:color-mix(in srgb,var(--bg) 85%,transparent);border:1px solid var(--rule);font-size:.875rem;line-height:1.45}
+.c-top{display:flex;align-items:center;gap:.6rem;padding-bottom:.6rem;border-bottom:1px solid var(--rule)}
+.c-top .av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:var(--acc-ink);font:700 .875rem/1 var(--disp)}
+.c-top small{display:block;color:var(--soft);font-size:.75rem}
+.msg{max-width:85%;padding:.55rem .8rem;border-radius:14px 14px 14px 4px;background:var(--bg3,#132623)}
+.msg.me{justify-self:end;border-radius:14px 14px 4px 14px;background:var(--acc);color:var(--acc-ink);font-weight:700}
+.reply{display:grid;align-items:start}.reply>*{grid-area:1/1}
+.reply .msg{max-width:85%}
+.typing{display:none}
+@media (prefers-reduced-motion: no-preference){
+  .mo .key .dots i{animation:slot 4s var(--eo) infinite both;animation-delay:calc(var(--k) * .35s + var(--j) * .12s)}
+  .mo .key.me .dots i{animation:none}
+  @keyframes slot{0%,8%{background:var(--rule)}20%,70%{background:var(--l5)}85%,100%{background:var(--rule)}}
+  .mo .bars i{animation:bar 3.2s ease-in-out infinite alternate;animation-delay:calc(var(--b) * -.23s)}
+  @keyframes bar{0%{transform:scaleY(.55)}100%{transform:scaleY(1)}}
+  /* one 9 s conversation; the answer takes the typing bubble's place in the same cell, so the card never changes height */
+  .mo .typing{display:flex;gap:4px;padding:.7rem .8rem;width:max-content;border-radius:14px 14px 14px 4px;background:var(--bg3,#132623);animation:typ 9s var(--eo) infinite both}
+  .mo .typing i{width:6px;height:6px;border-radius:50%;background:var(--soft);animation:dot 1.2s ease-in-out infinite}
+  .mo .typing i:nth-child(2){animation-delay:.2s}.mo .typing i:nth-child(3){animation-delay:.4s}
+  @keyframes dot{50%{transform:translateY(-3px);opacity:.5}}
+  .mo .v-sup .msg.me{animation:ask 9s var(--eo) infinite both}
+  .mo .v-sup .reply .msg{animation:ans 9s var(--eo) infinite both}
+  @keyframes ask{0%{opacity:0;transform:translateY(8px)}8%,88%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}
+  @keyframes typ{0%,10%{opacity:0;transform:translateY(6px)}16%,34%{opacity:1;transform:none}40%,100%{opacity:0;transform:none}}
+  @keyframes ans{0%,36%{opacity:0;transform:translateY(8px);filter:blur(3px)}46%,88%{opacity:1;transform:none;filter:none}96%,100%{opacity:0;transform:none;filter:none}}
+}
+
+/* ---- phone (shared by #how) ---- */
+.ph{width:min(100%,19.5rem);aspect-ratio:9/18.6;border-radius:40px;padding:10px;background:#061010;box-shadow:0 0 0 1px var(--rule),0 40px 80px -30px #000}
+.ph-in{position:relative;height:100%;border-radius:31px;background:var(--bg);overflow:hidden;font-size:.875rem;line-height:1.4;display:grid}
+.ph.sm{width:min(100%,16rem);aspect-ratio:auto}
+.ph.sm .ph-in{height:auto}
+.ph.sm .scr{min-height:22rem}
+.scr{grid-area:1/1;display:flex;flex-direction:column}
+.sc-top{display:flex;align-items:center;gap:.6rem;padding:1.6rem .9rem .8rem;background:var(--bg2);border-bottom:1px solid var(--rule)}
+.sc-top .av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--bg3,#132623)}
+.sc-top .av svg{width:18px;height:18px}
+.sc-top b{font-size:.875rem}.sc-top small{display:block;color:var(--soft);font-size:.75rem}
+.sc-body{display:grid;gap:.6rem;padding:.9rem;margin-top:auto}
+.ph .bubble{background:var(--bg3,#132623);border-radius:14px 14px 14px 4px;padding:.65rem .8rem}
+.ph .kb{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
+.ph .kb span{display:grid;place-items:center;text-align:center;min-height:2.3rem;padding:.3rem;border-radius:10px;background:var(--bg2);border:1px solid var(--rule);font-weight:700;font-size:.8125rem}
+.ph .kb span.hl{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.ph .kb span.w{grid-column:1/-1}
+.app-top{display:flex;justify-content:space-between;align-items:center;padding:1.6rem 1rem .5rem;color:var(--soft)}
+.plus{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--acc-ink);font:700 1.25rem/1 var(--body)}
+.sheet{margin:.5rem .9rem 0;padding:.75rem;border-radius:14px;background:var(--bg2);border:1px solid var(--rule);display:grid;gap:.5rem}
+.sheet .mi{font-size:.6875rem;color:var(--soft)}
+.sheet .hl{padding:.6rem .7rem;border-radius:10px;background:var(--acc);color:var(--acc-ink);font-weight:700}
+.ph .power{width:104px;height:104px;border-radius:50%;margin:auto auto .75rem;display:grid;place-items:center;background:radial-gradient(circle,color-mix(in srgb,var(--acc) 38%,transparent),transparent 70%)}
+.ph .power i{width:68px;height:68px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
+.ph .power svg{width:28px;height:28px;color:var(--acc-ink)}
+.ph .app-st{text-align:center;color:var(--acc);font-weight:700}
+.app-sub{text-align:center;color:var(--soft);font-size:.6875rem;margin:.2rem 0 auto;padding-bottom:2rem}
+
+/* ---- #how: the steps scroll, the phone shows the step being read ---- */
+.how{display:grid;gap:2rem}
+.steps2{border-top:1px solid var(--rule)}
+.st{display:grid;gap:1.5rem;padding-block:clamp(1.75rem,4vw,2.5rem);border-bottom:1px solid var(--rule)}
+.st-t{display:grid;grid-template-columns:clamp(2.75rem,5vw,4.5rem) minmax(0,1fr);gap:.5rem 1.25rem;align-items:baseline}
+.st .n{font:700 clamp(1.5rem,3vw,2.75rem)/1 var(--disp);color:var(--acc);letter-spacing:-.04em}
+.st h3{font-size:clamp(1.5rem,1.1rem + 1.8vw,2.75rem)}
+.st-t p{grid-column:2;color:var(--soft);max-width:27.54em}
+.st-t p a,.st-t p b{color:var(--fg)}
+.inl{display:grid;justify-items:start}
+.stage{display:none}
+@media (min-width:900px){
+  .how{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:var(--g);align-items:start}
+  .inl{display:none}
+  .stage{display:grid;justify-items:center;align-content:center;gap:1.5rem;position:sticky;top:5.5rem;height:calc(100svh - 7rem);max-height:52rem;min-height:36rem;
+    border:1px solid var(--rule);border-radius:var(--r2);overflow:hidden;
+    background:radial-gradient(90% 70% at 50% 105%,color-mix(in srgb,var(--l4) 30%,transparent),transparent 62%),radial-gradient(70% 60% at 90% 0%,color-mix(in srgb,var(--l7) 34%,transparent),transparent 70%),#0D1917}
+  .stage .ph{width:auto;height:min(36rem,calc(100svh - 13rem))}
+  .st{min-height:max(20rem,calc((100svh - 7rem) / 1.5));align-content:center}
+  .js .st h3,.js .st .n{transition:color .3s ease}
+  .js .st:not(.on) h3,.js .st:not(.on) .n{color:#5F8279}
+  .js .st:not(.on) p{color:#8FAFA6}
+  .stage-prog{display:flex;gap:.4rem}
+  .stage-prog i{width:28px;height:3px;border-radius:2px;background:var(--rule);transition:background-color .3s ease}
+  .stage-prog i.on{background:var(--acc)}
+  .js .stage .scr{opacity:0;filter:blur(4px);transform:translateY(10px) scale(.98);transition:opacity .45s var(--eo),filter .45s var(--eo),transform .45s var(--eo)}
+  .js .stage .scr.on{opacity:1;filter:none;transform:none}
+}
+html:not(.js) .stage .scr:not([data-k="2"]){display:none}
+
+/* ---- #devices: tiles that fill on hover (Armur service list) ---- */
+.tiles{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:var(--r2);overflow:hidden}
+@media (min-width:600px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tiles li{background:var(--bg)}
+.tile{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:.35rem 1rem;height:100%;min-height:clamp(11rem,16vw,14rem);padding:clamp(1.25rem,2vw,1.75rem);
+  isolation:isolate;text-decoration:none;color:var(--fg);transition:color .25s var(--eo)}
+.tile::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--acc);transform:scaleY(0);transform-origin:50% 100%;transition:transform .3s var(--eo)}
+.t-i{grid-row:1 / span 2;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--bg2);border:1px solid var(--rule);color:var(--acc);transition:background-color .25s ease,color .25s ease,border-color .25s ease}
+.t-i svg{width:24px;height:24px}
+.t-n{font:700 clamp(1.25rem,1rem + 1vw,1.75rem)/1.15 var(--disp);letter-spacing:-.02em}
+.t-a{grid-column:2;color:var(--soft);transition:color .25s ease}
+.t-go{grid-column:2;align-self:end;margin-top:1.25rem;color:var(--acc);transition:color .25s ease}
+.tile:focus-visible{outline-offset:-3px}
+.tile:focus-visible::before{transform:none}
+.tile:focus-visible,.tile:focus-visible .t-a,.tile:focus-visible .t-go{color:var(--acc-ink)}
+@media (hover:hover) and (pointer:fine){
+  .tile:hover::before{transform:none}
+  .tile:hover,.tile:hover .t-a,.tile:hover .t-go{color:var(--acc-ink)}
+  .tile:hover .t-i{background:var(--acc-ink);color:var(--acc);border-color:var(--acc-ink)}
+  .tile:hover .go{transform:translateX(4px)}
+}
+.tile:active{transform:scale(.99)}
+@media (max-width:599.98px){.tile{min-height:0}.t-go{margin-top:.75rem}}
+
+/* ---- #pricing: the prices live on /tarify/, here one band links there ---- */
+#pricing.sec{padding-block:clamp(.5rem,2vw,2rem)}
+.tlink{display:grid;gap:1.5rem var(--g);align-items:end;padding-block:clamp(2rem,4vw,3rem);border-block:1px solid var(--rule)}
+.tlink .mi{color:var(--acc);margin-bottom:.75rem}
+.tlink h2{font-size:clamp(1.75rem,1.2rem + 2.4vw,3.25rem);max-width:12.95em}
+.tlink .side{color:var(--soft);max-width:27.54em}
+.tlink .btn{justify-self:start}
+@media (min-width:1100px){.tlink{grid-template-columns:minmax(0,5fr) minmax(0,4fr) auto}.tlink .btn{justify-self:end}}
+
+/* ---- #renew: three linked steps, the friends scale ---- */
+.rn h3,.ref h3{font-size:clamp(1.5rem,2.6vw,2.25rem)}
+.chain{display:grid;gap:1px;margin-top:1.5rem;background:var(--rule);border:1px solid var(--rule);border-radius:var(--r2);overflow:hidden}
+@media (min-width:900px){.chain{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.chain li{position:relative;display:grid;gap:.4rem;align-content:start;padding:clamp(1.25rem,2vw,1.75rem);background:var(--bg2)}
+.chain .mi{color:var(--acc)}
+.ch-i{width:44px;height:44px;margin-bottom:.75rem;border-radius:12px;display:grid;place-items:center;background:var(--bg);border:1px solid var(--rule);color:var(--acc)}
+.ch-i svg{width:22px;height:22px}
+.chain li > b{font:700 1.25rem/1.2 var(--disp);letter-spacing:-.02em}
+.chain p{color:var(--soft);max-width:25.04em}.chain p b{color:var(--fg)}
+@media (min-width:900px){.chain li:not(:last-child)::after{content:"";position:absolute;right:-.85rem;top:50%;z-index:1;width:1.7rem;height:1.7rem;margin-top:-.85rem;border-radius:50%;background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230B1413' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 8h10.5M9 4l4 4-4 4'/%3E%3C/svg%3E") center/.875rem no-repeat}}
+.ref{margin-top:clamp(3.5rem,8vw,6rem);display:grid;gap:clamp(2rem,4vw,3rem)}
+.ref-h{display:grid;gap:1.5rem}
+@media (min-width:900px){.ref-h{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start;column-gap:var(--g)}}
+.ref-stats{display:grid;gap:1.5rem}
+@media (min-width:600px){.ref-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ref-stats p{display:grid;gap:.4rem}
+.ref-stats b{font:700 clamp(2.5rem,1.8rem + 3vw,4.5rem)/1 var(--disp);letter-spacing:-.045em;color:var(--acc)}
+.ref-stats span{color:var(--soft);max-width:21.28em}
+.scale ol{display:grid;gap:.75rem}
+.scale li{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:1rem;align-items:baseline;padding-block:.75rem;border-top:1px solid var(--rule)}
+.scale li b{font:700 1.125rem/1.2 var(--disp)}
+.scale li span{color:var(--soft)}
+.track{display:none}
+@media (min-width:700px){
+  .scale{position:relative;padding-top:2.25rem}
+  .track{display:block;position:absolute;top:2.25rem;left:0;right:0;height:4px;margin-top:-2px;border-radius:2px;background:var(--rule);overflow:hidden}
+  .track .fill{position:absolute;inset:0;background:linear-gradient(90deg,var(--l6),var(--acc));transform-origin:0 50%}
+  .scale ol{display:block;position:relative;height:5.5rem}
+  .scale li{position:absolute;top:0;left:var(--x);display:grid;grid-template-columns:none;gap:.25rem;padding:1.25rem 0 0;border:0;transform:translateX(-50%);text-align:center;white-space:nowrap}
+  .scale li:last-child{transform:translateX(-100%);text-align:right}
+  .scale li::before{content:"";position:absolute;top:-.45rem;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+  .scale li:last-child::before{left:auto;right:0;margin:0}
+}
+.ref .fine{margin-top:0;max-width:35.06em}
+@media (min-width:900px){.ref .fine{margin-left:calc((100% - var(--g)) * 5 / 12 + var(--g))}}
+.ref .fine a{color:var(--fg)}
+
+/* ---- #privacy: heading on the left, three facts with their icons ---- */
+.pv{display:grid;gap:clamp(2rem,5vw,3rem)}
+@media (min-width:1100px){.pv{grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--g);align-items:start}}
+.pv-h .mi{color:var(--acc);margin-bottom:.75rem}
+.pv-h h2{font-size:clamp(2.25rem,5vw,4.5rem);max-width:11.1em}
+.pv-h .side{margin-top:1.5rem;color:var(--soft);max-width:25.04em}
+.pv-list{border-top:1px solid var(--rule)}
+.pv-list li{display:grid;grid-template-columns:3.25rem minmax(0,1fr);gap:.35rem 1.25rem;padding-block:1.5rem;border-bottom:1px solid var(--rule)}
+.pv-i{grid-row:1 / span 2;width:3.25rem;height:3.25rem;border-radius:50%;display:grid;place-items:center;background:var(--bg2);border:1px solid var(--rule);color:var(--acc)}
+.pv-i svg{width:22px;height:22px}
+.pv-list h3{font-size:clamp(1.25rem,1rem + 1vw,1.6rem);align-self:center}
+.pv-list p{color:var(--soft);max-width:32.55em}
+.pv-list p a{color:var(--fg)}
+
+/* ---- #faq: heading and support stay on the left while the questions scroll ---- */
+.fq{display:grid;gap:clamp(2rem,5vw,3rem)}
+.fq-h .mi{color:var(--acc);margin-bottom:.75rem}
+#faq .faq summary{grid-template-columns:minmax(0,1fr) 2rem}
+#faq .faq .a{padding-left:0}
+.fq-h h2{font-size:clamp(2.25rem,5vw,4.5rem);max-width:9.25em}
+.fq-h .side{margin-top:1.25rem;color:var(--soft);max-width:22.54em}
+.help-card{display:grid;gap:.75rem;justify-items:start;margin-top:2rem;padding:1.5rem;border:1px solid var(--rule);border-radius:var(--r2);background:var(--bg2);max-width:26rem}
+.help-card .mi{color:var(--acc)}
+.help-card .cta{margin-top:.25rem}
+@media (min-width:1100px){.fq{grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--g);align-items:start}.fq-l{position:sticky;top:6rem}}
+.fq .faq{border-top:1px solid var(--rule)}
+
+/* «Три шага»: each screen plays its step when it comes up (stage) or scrolls into view (phones): the bot writes, the keys
+   appear, the right key is pressed; on step 3 the button is pressed and the VPN switches on. About 2.5 s, once per showing */
+@media (prefers-reduced-motion: no-preference){
+  .mo .scr.play .bubble,.mo .scr.play .sheet{animation:bub .55s var(--eo) .15s both}
+  @keyframes bub{from{opacity:0;transform:translateY(10px)}}
+  .mo .scr.play .kb span{animation:key .45s var(--eo) both;animation-delay:calc(.5s + var(--i) * .07s)}
+  @keyframes key{from{opacity:0;transform:translateY(6px)}}
+  .mo .scr.play .kb span.hl{animation:key .45s var(--eo) both,press .6s var(--eo) 1.5s both}
+  .mo .scr.play .sheet .hl{animation:press .6s var(--eo) 1.1s both}
+  @keyframes press{0%{background:var(--bg2);color:var(--fg);border-color:var(--rule);transform:none}35%{transform:scale(.94)}100%{transform:none}}
+  .mo .scr.play .power{animation:pow .8s var(--eo) 1.8s both}
+  @keyframes pow{from{opacity:.25;transform:scale(.9);filter:grayscale(1)}}
+  .mo .scr.play .app-st,.mo .scr.play .app-sub{animation:bub .5s var(--eo) 2.3s both}
+}
+
+.end{padding-top:clamp(2rem,5vw,4rem)}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://stratavpn.cc/#org","name":"Strata VPN","url":"https://stratavpn.cc/","logo":"https://stratavpn.cc/apple-touch-icon.png","email":"support@stratavpn.cc","foundingDate":"2022","sameAs":["https://t.me/strata_vpn_bot"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"support@stratavpn.cc","url":"https://t.me/strata_support","availableLanguage":"ru"}},{"@type":"WebSite","@id":"https://stratavpn.cc/#site","url":"https://stratavpn.cc/","name":"Strata VPN","inLanguage":"ru","publisher":{"@id":"https://stratavpn.cc/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Нужно ли выключать VPN для банков и Госуслуг?","acceptedAnswer":{"@type":"Answer","text":"Нет. Банки и российские сайты открываются напрямую, поэтому VPN можно не выключать."}},{"@type":"Question","name":"Есть ли пробный доступ?","acceptedAnswer":{"@type":"Answer","text":"Да, 3 дня за 30 ₽ по СБП или звёздами, один раз на аккаунт Telegram. Откройте бота и нажмите 3 дня за 30 ₽ — подписка появится сразу после оплаты. Пробный период платный, чтобы его брали люди, а не боты."}},{"@type":"Question","name":"Какие приложения нужны?","acceptedAnswer":{"@type":"Answer","text":"Happ или Incy. В них маршрутизация Strata VPN включается сама. Пошаговые инструкции для каждого устройства — на странице подключения ."}},{"@type":"Question","name":"Не нахожу Happ или Incy в App Store — что делать?","acceptedAnswer":{"@type":"Answer","text":"Если приложение уже стоит на iPhone или iPad — пользуйтесь им дальше, удалять не нужно. Чтобы iPhone не убрал его сам: Настройки → App Store → выключите Сгружать неиспользуемые . Если устройство новое или приложение удалено — напишите в поддержку , подскажем, как установить."}},{"@type":"Question","name":"Сколько устройств можно подключить?","acceptedAnswer":{"@type":"Answer","text":"Start — до 3, Personal — до 10 на одного человека. Family — до 6 человек, всего до 30 устройств, до 5 на каждую ссылку. Если нужно больше, их можно докупить через поддержку."}},{"@type":"Question","name":"Можно ли менять страну подключения?","acceptedAnswer":{"@type":"Answer","text":"Да. В приложении есть серверы в нескольких странах, в том числе в России. Локацию можно сменить в любой момент."}},{"@type":"Question","name":"Где управлять подпиской?","acceptedAnswer":{"@type":"Answer","text":"В боте: Моя подписка — срок и ссылка для приложений, Тарифы (после покупки — Продлить ) — тарифы и продление."}},{"@type":"Question","name":"Новый телефон — что делать?","acceptedAnswer":{"@type":"Answer","text":"Установите Happ или Incy и добавьте ту же ссылку из раздела Моя подписка в боте. Пошагово — в статье о новом телефоне ."}},{"@type":"Question","name":"Что делать, если VPN не подключается или перестал работать?","acceptedAnswer":{"@type":"Answer","text":"Проверьте, что устройство подключено к интернету. Обновите подписку в приложении — потяните список серверов вниз. Выберите другую локацию. Если не помогло, напишите в поддержку : укажите устройство, приложение, что происходит при подключении, и ваш ID из бота."}},{"@type":"Question","name":"Как оплатить?","acceptedAnswer":{"@type":"Answer","text":"Прямо в боте: Тарифы → тариф и срок → способ оплаты, бот выставит счёт и сам продлит подписку после оплаты. Если удобного способа нет в списке, напишите в поддержку : тариф, срок и ваш ID."}},{"@type":"Question","name":"Можно ли вернуть деньги?","acceptedAnswer":{"@type":"Answer","text":"Да. В течение 30 дней вернём всю сумму: СБП — на счёт, звёзды — звёздами. Позже — за оставшиеся дни подписки. Платёж криптовалютой не возвращается. Напишите в поддержку или на support@stratavpn.cc и укажите номер заказа. Все условия — в статье о возврате ."}},{"@type":"Question","name":"Что будет после окончания подписки?","acceptedAnswer":{"@type":"Answer","text":"VPN перестанет работать, а ссылка сохранится. После продления всё заработает по той же ссылке — настраивать заново не нужно."}},{"@type":"Question","name":"Можно поделиться подпиской?","acceptedAnswer":{"@type":"Answer","text":"Ссылка личная: её не публикуют и не перепродают. Для близких есть тариф Family — у каждого своя ссылка."}},{"@type":"Question","name":"Какие правила у сервиса?","acceptedAnswer":{"@type":"Answer","text":"Соблюдайте законы страны, в которой вы находитесь. Без спама, атак на чужие ресурсы и взлома. Торренты и другие P2P-сети через серверы Strata запрещены. При массовой раздаче или перепродаже ссылки доступ может быть ограничен. Полные правила — в боте: Помощь → Правила ."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<header class="bar" id="bar">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Strata VPN — в начало страницы"><svg class="lk" viewBox="8 2 439.3 96" aria-hidden="true"><clipPath id="lks"><path d="M50 4 L90 17 V47 C90 72 73 88 50 96 C27 88 10 72 10 47 V17 Z"/></clipPath><clipPath id="lkw"><rect x="0" y="0" width="447.3" height="47.7"/><rect x="0" y="50.3" width="447.3" height="49.7"/></clipPath><g clip-path="url(#lks)"><rect x="-20" y="0" width="140" height="24" fill="#B5F0E2"/><rect x="-27" y="26" width="140" height="22" fill="#2BD4B4"/><rect x="-14" y="50" width="140" height="22" fill="#157C6A"/><rect x="-23" y="74" width="140" height="26" fill="#E3FAF4"/></g><g clip-path="url(#lkw)" fill="currentColor"><g transform="translate(114 72) scale(0.6133)"><path d="M3.6 -24.6H24.7Q25.2 -21.5 27.6 -19.2Q30 -16.9 34.05 -15.65Q38.1 -14.4 43.6 -14.4Q51.2 -14.4 55.6 -16.35Q60 -18.3 60 -22.1Q60 -25 57.5 -26.6Q55 -28.2 47.9 -28.9L33.9 -30.2Q18.4 -31.6 11.4 -37.25Q4.4 -42.9 4.4 -52.5Q4.4 -60.3 8.95 -65.7Q13.5 -71.1 21.75 -73.85Q30 -76.6 41 -76.6Q51.8 -76.6 60.2 -73.55Q68.6 -70.5 73.55 -64.9Q78.5 -59.3 78.9 -51.9H57.9Q57.5 -54.6 55.35 -56.55Q53.2 -58.5 49.5 -59.55Q45.8 -60.6 40.6 -60.6Q33.6 -60.6 29.5 -58.75Q25.4 -56.9 25.4 -53.3Q25.4 -50.7 27.85 -49.1Q30.3 -47.5 36.7 -46.9L51.6 -45.4Q62.3 -44.4 68.7 -41.95Q75.1 -39.5 78 -35.2Q80.9 -30.9 80.9 -24.5Q80.9 -16.6 76.2 -10.75Q71.5 -4.9 63 -1.65Q54.5 1.6 43.2 1.6Q31.6 1.6 22.75 -1.65Q13.9 -4.9 8.9 -10.85Q3.9 -16.8 3.6 -24.6Z"/><path d="M118.3 -65.9H139.1V0H118.3ZM89.7 -75H167.7V-56.6H89.7Z"/><path d="M194.4 -42.2H221.7Q226.7 -42.2 229.5 -44.5Q232.3 -46.8 232.3 -50.9Q232.3 -55.1 229.5 -57.35Q226.7 -59.6 221.7 -59.6H191.5L200.8 -69.5V0H180.1V-75H224.6Q233.2 -75 239.6 -71.95Q246 -68.9 249.6 -63.55Q253.2 -58.2 253.2 -50.9Q253.2 -43.8 249.6 -38.4Q246 -33 239.6 -30Q233.2 -27 224.6 -27H194.4ZM205.6 -35.1H228.9L255.8 0H231.8Z"/><path d="M283.2 -14.4V-31.1H334.9V-14.4ZM323.1 -75 357.2 0H335.1L306.5 -66.2H312.5L283.8 0H261.7L295.8 -75Z"/><path d="M391.3 -65.9H412.1V0H391.3ZM362.7 -75H440.7V-56.6H362.7Z"/><path d="M467.7 -14.4V-31.1H519.4V-14.4ZM507.6 -75 541.7 0H519.6L491 -66.2H497L468.3 0H446.2L480.3 -75Z"/></g></g></svg></a>
+    <button class="menu-t" type="button" aria-expanded="false" aria-controls="mnav" hidden>Меню</button>
+    <nav id="mnav" aria-label="Разделы">
+      <ul>
+        <li class="nav-home"><a href="#top" aria-current="page" data-roll>Главная</a></li>
+        <li><a href="install/index.html" data-roll>Подключение</a></li>
+        <li><a href="tarify/index.html" data-roll>Тарифы</a></li>
+        <li><a href="help/index.html" data-roll>Помощь</a></li>
+      </ul>
+      <p class="menu-go"><a class="bar-cta" href="https://t.me/strata_vpn_bot?start=src_mirror_menu" target="_blank" rel="noopener">Открыть бота</a></p>
+    </nav>
+    <a class="bar-cta" href="https://t.me/strata_vpn_bot?start=src_mirror_header" target="_blank" rel="noopener">Открыть бота</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <canvas class="wires" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="cap">
+        <p class="w w1" aria-hidden="true"><span class="ch" style="--c:0">S</span><span class="ch" style="--c:1;margin-left:-0.04em">T</span><span class="ch" style="--c:2;margin-left:-0.03em">R</span><span class="ch" style="--c:3;margin-left:0.06em">A</span><span class="ch" style="--c:4">T</span><span class="ch" style="--c:5">A</span></p>
+        <div class="hero-obj" aria-hidden="true">
+          <svg viewBox="0 0 100 100">
+            <clipPath id="hc"><path d="M50 4 L90 17 V47 C90 72 73 88 50 96 C27 88 10 72 10 47 V17 Z"/></clipPath>
+            <g clip-path="url(#hc)">
+              <rect class="ly" style="--l:0;--k:-1.00;--o:-4px;--dir:1" x="-20" y="4" width="140" height="12" fill="#E3FAF4"/>
+              <rect class="ly" style="--l:1;--k:-0.71;--o:-9px;--dir:-1" x="-20" y="15.5" width="140" height="12" fill="#B5F0E2"/>
+              <rect class="ly" style="--l:2;--k:-0.43;--o:2px;--dir:1" x="-20" y="27" width="140" height="12" fill="#7FE5D0"/>
+              <rect class="ly" style="--l:3;--k:-0.14;--o:-6px;--dir:-1" x="-20" y="38.5" width="140" height="12" fill="#2BD4B4"/>
+              <rect class="ly" style="--l:4;--k:0.14;--o:5px;--dir:1" x="-20" y="50" width="140" height="12" fill="#22B89C"/>
+              <rect class="ly" style="--l:5;--k:0.43;--o:-8px;--dir:-1" x="-20" y="61.5" width="140" height="12" fill="#1B9A83"/>
+              <rect class="ly" style="--l:6;--k:0.71;--o:0px;--dir:1" x="-20" y="73" width="140" height="12" fill="#157C6A"/>
+              <rect class="ly" style="--l:7;--k:1.00;--o:-4px;--dir:-1" x="-20" y="84.5" width="140" height="12" fill="#0F5E51"/>
+            </g>
+          </svg>
+        </div>
+        <p class="w w2" aria-hidden="true"><span class="ch" style="--c:6">V</span><span class="ch" style="--c:7">P</span><span class="ch" style="--c:8;margin-left:-0.03em">N</span></p>
+        <p class="cap-note mi" data-scramble>Работаем с 2022 года</p>
+      </div>
+    </div>
+    <div class="wrap hero-foot">
+      <div class="enter">
+        <h1 id="hero-title"><span class="hw" style="--h:0">VPN,</span> <span class="hw" style="--h:1">который</span> <span class="hw" style="--h:2">можно</span> <span class="hw" style="--h:3">не</span> <span class="hw" style="--h:4">выключать</span></h1>
+        <p class="lead">Включили один раз — и пользуетесь телефоном как обычно. Ничего не нужно переключать.</p>
+      </div>
+      <div class="hero-act enter">
+        <a class="btn" href="https://t.me/strata_vpn_bot?start=src_mirror_hero" target="_blank" rel="noopener">Попробовать 3 дня за 30 ₽ <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span></a>
+        <p class="note">По СБП или звёздами. Без автопродления.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="rules" id="principles" aria-labelledby="rules-title"><div class="pin"><div class="wrap">
+      <div class="head"><p class="mi">Три правила</p><h2 id="rules-title">Чем Strata отличается</h2></div>
+      <div class="rules-list"><article class="rule on" id="r1"><p class="n mi">/01</p><h3>Российские сайты&nbsp;— <em>напрямую</em></h3><p>Профиль маршрутизации Strata VPN сам решает, куда отправить соединение. Банки, Госуслуги и&nbsp;маркетплейсы открываются как без&nbsp;VPN, остальное идёт через сервер Strata. Перед входом в&nbsp;банк VPN не&nbsp;нужно выключать.</p></article><article class="rule" id="r2"><p class="n mi">/02</p><h3>Одна ссылка&nbsp;— <em>все устройства</em></h3><p>До&nbsp;3 устройств в&nbsp;Start и&nbsp;до&nbsp;10 в&nbsp;Personal: iPhone, Android, Windows, macOS, Linux и&nbsp;телевизоры. В&nbsp;Family до&nbsp;6 человек, у&nbsp;каждого свой ключ. При продлении ссылка остаётся прежней.</p></article><article class="rule" id="r3"><p class="n mi">/03</p><h3>Продлеваете <em>сами</em></h3><p>Без автопродления: продлеваете сами, когда удобно. Бот напомнит за&nbsp;2&nbsp;дня до&nbsp;окончания. Все тарифы и&nbsp;сроки&nbsp;— на&nbsp;странице <a href="tarify/index.html">«Тарифы»</a> и&nbsp;в&nbsp;боте, на&nbsp;последнем шаге ничего не&nbsp;добавляется.</p></article></div>
+      <div class="rules-prog" aria-hidden="true"><span><i></i></span><span><i></i></span><span><i></i></span></div>
+    </div></div></section>
+
+  <section class="sec" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="why-title">Всё нужное — в одной подписке</h2>
+        <p class="side">Четыре вещи, о которых чаще всего спрашивают. Проверить их на своих устройствах можно в пробный период — 3 дня за 30 ₽.</p>
+      </div>
+      <div class="bento"><article class="bc bc-fam"><div class="bc-v" aria-hidden="true"><div class="v-fam"><div class="keys"><div class="key me" style="--k:0"><span class="mi">Ключ 1 · ваш</span><span class="dots"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i></span></div><div class="key" style="--k:1"><span class="mi">Ключ 2</span><span class="dots"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i></span></div><div class="key" style="--k:2"><span class="mi">Ключ 3</span><span class="dots"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i></span></div><div class="key" style="--k:3"><span class="mi">Ключ 4</span><span class="dots"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i></span></div><div class="key" style="--k:4"><span class="mi">Ключ 5</span><span class="dots"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i></span></div><div class="key" style="--k:5"><span class="mi">Ключ 6</span><span class="dots"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i></span></div></div><p class="eq"><b>6</b> ключей × <b>5</b> устройств = <b>30</b></p></div></div><div class="bc-t"><h3>Одна подписка на всю семью</h3><p>В тарифе Family до 6 человек. У каждого своя ссылка, до 5 устройств на ссылку, всего до 30 — делиться одной ссылкой не нужно.</p></div></article><article class="bc bc-geo"><div class="bc-v" aria-hidden="true"><div class="v-loc"><div class="card"><p class="mi">Локация</p><div class="win"><ul><li><span class="fl mi">LV</span>Латвия</li><li><span class="fl mi">RU</span>Россия</li><li><span class="fl mi">ES</span>Испания</li><li><span class="fl mi">US</span>США</li><li><span class="fl mi">FI</span>Финляндия</li><li><span class="fl mi">CA</span>Канада</li><li><span class="fl mi">NL</span>Нидерланды</li><li><span class="fl mi">LV</span>Латвия</li><li><span class="fl mi">RU</span>Россия</li><li><span class="fl mi">ES</span>Испания</li><li><span class="fl mi">US</span>США</li><li><span class="fl mi">FI</span>Финляндия</li><li><span class="fl mi">CA</span>Канада</li><li><span class="fl mi">NL</span>Нидерланды</li><li><span class="fl mi">LV</span>Латвия</li></ul><i class="sel" aria-hidden="true"></i></div></div></div></div><div class="bc-t"><h3>Можно выбрать локацию</h3><p>В приложении есть серверы в нескольких странах, в том числе в России. Локацию можно сменить в любой момент.</p></div></article><article class="bc bc-trf"><div class="bc-v" aria-hidden="true"><div class="v-traf"><div class="card"><div class="row"><span class="mi">Трафик за месяц</span><span class="mi acc">Без лимита</span></div><p class="inf">∞ <span>ГБ</span></p><div class="bars"><i style="--h:38%;--b:0"></i><i style="--h:62%;--b:1"></i><i style="--h:45%;--b:2"></i><i style="--h:80%;--b:3"></i><i style="--h:52%;--b:4"></i><i style="--h:70%;--b:5"></i><i style="--h:94%;--b:6"></i><i style="--h:58%;--b:7"></i><i style="--h:76%;--b:8"></i><i style="--h:48%;--b:9"></i><i style="--h:88%;--b:10"></i><i style="--h:66%;--b:11"></i><i style="--h:100%;--b:12"></i><i style="--h:72%;--b:13"></i></div></div></div></div><div class="bc-t"><h3>Трафик без лимита</h3><p>Гигабайты не считаем ни на одном тарифе. Скорость зависит от вашей сети и сервера — её удобно проверить в пробный период.</p></div></article><article class="bc bc-sup"><div class="bc-v" aria-hidden="true"><div class="v-sup"><div class="chat"><div class="c-top"><span class="av">S</span><span><b>Поддержка Strata</b><small>отвечают люди</small></span></div><p class="msg me">Как подключить телевизор?</p><div class="reply"><p class="typing"><i></i><i></i><i></i></p><p class="msg">В боте откройте «Моя подписка» <span class="ar" role="img" aria-label="→"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span> «QR-код» и отсканируйте его в приложении на телевизоре.</p></div></div></div></div><div class="bc-t"><h3>Поможем подключить</h3><p><a class="out" href="https://t.me/strata_support">Напишите в поддержку</a> — отвечают люди. Объясним по шагам, без терминов. От телефона до телевизора.</p></div></article></div>
+    </div>
+  </section>
+
+  <section class="sec" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="how-title">Три шага, около минуты</h2>
+        <p class="side">Всё делается в Telegram-боте и одном приложении. На каждом шаге понятно, что делать дальше, — без сетевых настроек. Пошагово для каждого устройства — <a href="install/index.html">в инструкции</a>.</p>
+      </div>
+      <div class="how">
+        <ol class="steps2"><li class="st on" data-k="0"><div class="st-t"><span class="n" aria-hidden="true">/1</span><h3><span class="sr">Шаг 1. </span>Откройте бота</h3><p>Запустите <a class="out" href="https://t.me/strata_vpn_bot?start=src_mirror_steps" target="_blank" rel="noopener">бота</a> и нажмите <b>3 дня за 30 ₽</b>. Подписка появится сразу после оплаты.</p></div><div class="inl" aria-hidden="true"><div class="ph sm"><div class="ph-in"><div class="scr on"><div class="sc-top"><span class="av"><svg viewBox="0 0 100 100" aria-hidden="true"><clipPath id="sha1"><path d="M50 4 L90 17 V47 C90 72 73 88 50 96 C27 88 10 72 10 47 V17 Z"/></clipPath><g clip-path="url(#sha1)"><rect x="-20" y="0" width="140" height="24" fill="#B5F0E2"/><rect x="-27" y="26" width="140" height="22" fill="#2BD4B4"/><rect x="-14" y="50" width="140" height="22" fill="#157C6A"/><rect x="-23" y="74" width="140" height="26" fill="#E3FAF4"/></g></svg></span><span><b>Strata VPN</b><small>бот</small></span></div><div class="sc-body"><div class="bubble">Попробуйте 3 дня за 30 ₽.<br>Без автопродления: продлеваете сами, когда удобно.</div><div class="kb"><span class="hl w" style="--i:0">3 дня за 30 ₽</span><span class="" style="--i:1">Тарифы</span><span class="" style="--i:2">Подключить</span><span class="" style="--i:3">Дни за друзей</span><span class="w" style="--i:4">Помощь</span></div></div></div></div></div></div></li><li class="st" data-k="1"><div class="st-t"><span class="n" aria-hidden="true">/2</span><h3><span class="sr">Шаг 2. </span>Установите Happ или Incy</h3><p>В боте нажмите <b>Подключить</b> и выберите устройство — бот покажет, какое приложение поставить.</p></div><div class="inl" aria-hidden="true"><div class="ph sm"><div class="ph-in"><div class="scr on"><div class="sc-top"><span class="av"><svg viewBox="0 0 100 100" aria-hidden="true"><clipPath id="shb1"><path d="M50 4 L90 17 V47 C90 72 73 88 50 96 C27 88 10 72 10 47 V17 Z"/></clipPath><g clip-path="url(#shb1)"><rect x="-20" y="0" width="140" height="24" fill="#B5F0E2"/><rect x="-27" y="26" width="140" height="22" fill="#2BD4B4"/><rect x="-14" y="50" width="140" height="22" fill="#157C6A"/><rect x="-23" y="74" width="140" height="26" fill="#E3FAF4"/></g></svg></span><span><b>Strata VPN</b><small>бот</small></span></div><div class="sc-body"><div class="bubble"><b>Подключить</b><br>Выберите устройство — бот покажет, какое приложение поставить.</div><div class="kb"><span class="hl " style="--i:0">iPhone и iPad</span><span class="" style="--i:1">Android</span><span class="" style="--i:2">Windows</span><span class="" style="--i:3">macOS</span><span class="" style="--i:4">Linux</span><span class="" style="--i:5">Телевизор</span></div></div></div></div></div></div></li><li class="st" data-k="2"><div class="st-t"><span class="n" aria-hidden="true">/3</span><h3><span class="sr">Шаг 3. </span>Добавьте подписку</h3><p>В боте нажмите <b>Скопировать ссылку</b>, в приложении — <b>«+»</b> <span class="ar" role="img" aria-label="→"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span> <b>«Из буфера обмена»</b>. Включите VPN — готово.</p></div><div class="inl" aria-hidden="true"><div class="ph sm"><div class="ph-in"><div class="scr on"><div class="app-top"><span class="mi">Happ</span><span class="plus" aria-hidden="true">+</span></div><div class="sheet"><p class="mi">Добавить подписку</p><span class="hl">Из буфера обмена</span></div><div class="power"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg></i></div><p class="app-st">Подключено</p><p class="app-sub mi">Strata VPN</p></div></div></div></div></li></ol>
+        <div class="stage" aria-hidden="true"><div class="ph"><div class="ph-in"><div class="scr on" data-k="0"><div class="sc-top"><span class="av"><svg viewBox="0 0 100 100" aria-hidden="true"><clipPath id="sha0"><path d="M50 4 L90 17 V47 C90 72 73 88 50 96 C27 88 10 72 10 47 V17 Z"/></clipPath><g clip-path="url(#sha0)"><rect x="-20" y="0" width="140" height="24" fill="#B5F0E2"/><rect x="-27" y="26" width="140" height="22" fill="#2BD4B4"/><rect x="-14" y="50" width="140" height="22" fill="#157C6A"/><rect x="-23" y="74" width="140" height="26" fill="#E3FAF4"/></g></svg></span><span><b>Strata VPN</b><small>бот</small></span></div><div class="sc-body"><div class="bubble">Попробуйте 3 дня за 30 ₽.<br>Без автопродления: продлеваете сами, когда удобно.</div><div class="kb"><span class="hl w" style="--i:0">3 дня за 30 ₽</span><span class="" style="--i:1">Тарифы</span><span class="" style="--i:2">Подключить</span><span class="" style="--i:3">Дни за друзей</span><span class="w" style="--i:4">Помощь</span></div></div></div><div class="scr" data-k="1"><div class="sc-top"><span class="av"><svg viewBox="0 0 100 100" aria-hidden="true"><clipPath id="shb0"><path d="M50 4 L90 17 V47 C90 72 73 88 50 96 C27 88 10 72 10 47 V17 Z"/></clipPath><g clip-path="url(#shb0)"><rect x="-20" y="0" width="140" height="24" fill="#B5F0E2"/><rect x="-27" y="26" width="140" height="22" fill="#2BD4B4"/><rect x="-14" y="50" width="140" height="22" fill="#157C6A"/><rect x="-23" y="74" width="140" height="26" fill="#E3FAF4"/></g></svg></span><span><b>Strata VPN</b><small>бот</small></span></div><div class="sc-body"><div class="bubble"><b>Подключить</b><br>Выберите устройство — бот покажет, какое приложение поставить.</div><div class="kb"><span class="hl " style="--i:0">iPhone и iPad</span><span class="" style="--i:1">Android</span><span class="" style="--i:2">Windows</span><span class="" style="--i:3">macOS</span><span class="" style="--i:4">Linux</span><span class="" style="--i:5">Телевизор</span></div></div></div><div class="scr" data-k="2"><div class="app-top"><span class="mi">Happ</span><span class="plus" aria-hidden="true">+</span></div><div class="sheet"><p class="mi">Добавить подписку</p><span class="hl">Из буфера обмена</span></div><div class="power"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg></i></div><p class="app-st">Подключено</p><p class="app-sub mi">Strata VPN</p></div></div></div>
+          <div class="stage-prog"><i class="on"></i><i></i><i></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="devices" aria-labelledby="devices-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="devices-title">Где работает</h2>
+        <p class="side">Одна ссылка для всех устройств. Откройте своё — там короткая инструкция и кнопка, которая откроет бота на нужном шаге.</p>
+      </div>
+      <ul class="tiles"><li><a class="tile" href="install/iphone/index.html"><span class="t-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="9" height="17" rx="2"/><rect x="14" y="7" width="7" height="11" rx="1.5"/><path d="M6.5 17.5h2"/></svg></span><span class="t-n">iPhone и iPad</span><span class="t-a">Happ или Incy из App Store</span><span class="t-go mi">Инструкция <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span></span></a></li><li><a class="tile" href="install/android/index.html"><span class="t-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3M9 5.5h6"/></svg></span><span class="t-n">Android</span><span class="t-a">Happ файлом APK или Incy из Google Play</span><span class="t-go mi">Инструкция <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span></span></a></li><li><a class="tile" href="install/windows/index.html"><span class="t-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="13" rx="1.5"/><path d="M8 20.5h8M12 16.5v4"/></svg></span><span class="t-n">Windows</span><span class="t-a">Приложение для компьютера</span><span class="t-go mi">Инструкция <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span></span></a></li><li><a class="tile" href="install/mac/index.html"><span class="t-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4.5" width="16" height="11" rx="1.5"/><path d="M2 19.5h20"/></svg></span><span class="t-n">macOS</span><span class="t-a">Happ или Incy, файл .dmg</span><span class="t-go mi">Инструкция <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span></span></a></li><li><a class="tile" href="install/linux/index.html"><span class="t-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="m6.5 9 3 3-3 3M12 15h5"/></svg></span><span class="t-n">Linux</span><span class="t-a">Пакет .deb для x64</span><span class="t-go mi">Инструкция <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span></span></a></li><li><a class="tile" href="install/tv/index.html"><span class="t-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="12.5" rx="1.5"/><path d="M8 20.5h8"/></svg></span><span class="t-n">Android&nbsp;TV и&nbsp;Apple&nbsp;TV</span><span class="t-a">Подключение по QR-коду из бота</span><span class="t-go mi">Инструкция <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span></span></a></li></ul>
+    </div>
+  </section>
+
+  <section class="sec" id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+      <div class="tlink">
+        <div><h2 id="pricing-title">Для себя или для всей семьи</h2></div>
+        <p class="side">Start, Personal и Family на 1, 3 или 12 месяцев. Чем длиннее срок, тем дешевле месяц: от 199 ₽, а в Family — от 83 ₽ с человека.</p>
+        <a class="btn" href="tarify/index.html">Тарифы и цены <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="renew" aria-labelledby="renew-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="renew-title">Когда удобно вам</h2>
+        <p class="side">Любой тариф можно оформить в подарок прямо в боте. За друзей, которые оплатили подписку, начисляются дни.</p>
+      </div>
+      <div class="rn">
+        <h3>Как продлить</h3>
+        <ol class="chain">
+          <li><span class="ch-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4 4v15H6z"/><path d="M14 2.5v4h4M9 12h6M9 15.5h6M9 19h4"/></svg></span><span class="mi" aria-hidden="true">/1</span><b>Выберите тариф и срок</b><p>В боте, раздел <b class="k">Продлить</b> — цены те же, что на странице <a href="tarify/index.html">«Тарифы»</a>.</p></li>
+          <li><span class="ch-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6.5 15h4"/></svg></span><span class="mi" aria-hidden="true">/2</span><b>Оплатите</b><p>По СБП, криптовалютой или звёздами Telegram — прямо в боте по выставленному счёту.</p></li>
+          <li><span class="ch-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><span class="mi" aria-hidden="true">/3</span><b>Пользуйтесь дальше</b><p>Подписка продлится по той же ссылке.</p></li>
+        </ol>
+      </div>
+      <div class="ref">
+        <div class="ref-h"><h3>Дни за друзей</h3>
+          <div class="ref-stats">
+            <p><b>+15</b><span>дней другу к его первой оплате</span></p>
+            <p><b>15–90</b><span>дней вам за друга: 15, 45 или 90 — за его оплату на 1, 3 или 12 месяцев</span></p>
+          </div>
+        </div>
+        <div class="scale">
+          <div class="track" aria-hidden="true"><i class="fill"></i></div>
+          <ol>
+            <li style="--x:30%"><b>3 друга</b><span>ещё +7 дней</span></li>
+            <li style="--x:50%"><b>5 друзей</b><span>ещё +30 дней</span></li>
+            <li style="--x:100%"><b>10 друзей</b><span>год бесплатно</span></li>
+          </ol>
+        </div>
+        <p class="fine">Ссылка для друзей — в боте, раздел «Дни за друзей». Ваши дни приходят через 30 дней, если друг пользуется VPN, и сами добавляются к подписке; всего — до года, дни не сгорают. Засчитываются новые клиенты и реальные оплаты. <a href="druzya/index.html">Подробно о днях за друзей</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="privacy" aria-labelledby="privacy-title">
+    <div class="wrap pv">
+      <div class="pv-h">
+        <h2 id="privacy-title">Что мы делаем с данными</h2>
+        <p class="side">Только то, что можно проверить, — без обещаний стопроцентной защиты.</p>
+      </div>
+      <ul class="pv-list">
+        <li><span class="pv-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2"/></svg></span><h3>Соединение шифруется</h3><p>Трафик между вашим устройством и сервером Strata шифруется современными протоколами.</p></li>
+        <li><span class="pv-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11l6 2.5M21 4l-3 16-9-6.5M21 4 9 13.5V19l3-3.2"/></svg></span><h3>Нужен только Telegram</h3><p>Бот не просит телефон, почту или данные карты. Для подписки достаточно аккаунта Telegram.</p></li>
+        <li><span class="pv-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8l4 4v15H6z"/><path d="M14 2.5v4h4M9 12h6M9 15.5h6M9 19h4"/></svg></span><h3>Правила открыты</h3><p>Что хранится и сколько — в <a href="privacy/index.html">политике конфиденциальности</a>, условия — в <a href="terms/index.html">пользовательском соглашении</a>.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="faq-title">
+    <div class="wrap fq">
+      <div class="fq-l">
+        <div class="fq-h">
+            <h2 id="faq-title">Частые вопросы</h2>
+          <p class="side">Не нашли ответ — напишите в поддержку и укажите ваш ID из бота.</p>
+        </div>
+        <div class="help-card">
+          <p class="mi">Поддержка</p>
+          <p>Отвечают люди. Объясним по шагам, без терминов.</p>
+          <div class="cta"><a class="btn" href="https://t.me/strata_support">Написать в поддержку <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span></a></div>
+          <a class="lnk" href="help/index.html">Все ответы — в базе знаний <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span></a>
+        </div>
+      </div>
+      <div class="faq">
+        <details name="faq"><summary><span>Нужно ли выключать VPN для банков и Госуслуг?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Нет. Банки и российские сайты открываются напрямую, поэтому VPN можно не выключать.</p></div></details>
+        <details name="faq"><summary><span>Есть ли пробный доступ?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Да, 3 дня за 30 ₽ по СБП или звёздами, один раз на аккаунт Telegram. Откройте <a class="out" href="https://t.me/strata_vpn_bot?start=src_mirror_faq" target="_blank" rel="noopener">бота</a> и нажмите <b>3 дня за 30 ₽</b> — подписка появится сразу после оплаты. Пробный период платный, чтобы его брали люди, а не боты.</p></div></details>
+        <details name="faq"><summary><span>Какие приложения нужны?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Happ или Incy. В них маршрутизация Strata VPN включается сама. Пошаговые инструкции для каждого устройства — <a href="install/index.html">на странице подключения</a>.</p></div></details>
+        <details name="faq"><summary><span>Не нахожу Happ или Incy в App Store — что делать?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Если приложение уже стоит на iPhone или iPad — пользуйтесь им дальше, удалять не нужно. Чтобы iPhone не убрал его сам: Настройки <span class="ar" role="img" aria-label="→"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span> App Store <span class="ar" role="img" aria-label="→"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span> выключите <b>Сгружать неиспользуемые</b>.</p><p>Если устройство новое или приложение удалено — <a class="out" href="https://t.me/strata_support">напишите в поддержку</a>, подскажем, как установить.</p></div></details>
+        <details name="faq"><summary><span>Сколько устройств можно подключить?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Start — до 3, Personal — до 10 на одного человека. Family — до 6 человек, всего до 30 устройств, до 5 на каждую ссылку. Если нужно больше, их можно докупить через поддержку.</p></div></details>
+        <details name="faq"><summary><span>Можно ли менять страну подключения?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Да. В приложении есть серверы в нескольких странах, в том числе в России. Локацию можно сменить в любой момент.</p></div></details>
+        <details name="faq"><summary><span>Где управлять подпиской?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>В боте: <b>Моя подписка</b> — срок и ссылка для приложений, <b>Тарифы</b> (после покупки — <b>Продлить</b>) — тарифы и продление.</p></div></details>
+        <details name="faq"><summary><span>Новый телефон — что делать?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Установите Happ или Incy и добавьте ту же ссылку из раздела <b>Моя подписка</b> в боте. Пошагово — <a href="help/novyj-telefon/index.html">в статье о новом телефоне</a>.</p></div></details>
+        <details name="faq"><summary><span>Что делать, если VPN не подключается или перестал работать?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><ol><li>Проверьте, что устройство подключено к интернету.</li><li>Обновите подписку в приложении — потяните список серверов вниз.</li><li>Выберите другую локацию.</li><li>Если не помогло, <a class="out" href="https://t.me/strata_support">напишите в поддержку</a>: укажите устройство, приложение, что происходит при подключении, и ваш ID из бота.</li></ol></div></details>
+        <details name="faq"><summary><span>Как оплатить?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Прямо в боте: <b>Тарифы</b> <span class="ar" role="img" aria-label="→"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span> тариф и срок <span class="ar" role="img" aria-label="→"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span> способ оплаты, бот выставит счёт и сам продлит подписку после оплаты. Если удобного способа нет в списке, <a class="out" href="https://t.me/strata_support">напишите в поддержку</a>: тариф, срок и ваш ID.</p></div></details>
+        <details name="faq"><summary><span>Можно ли вернуть деньги?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Да. В течение 30 дней вернём всю сумму: СБП — на счёт, звёзды — звёздами. Позже — за оставшиеся дни подписки. Платёж криптовалютой не возвращается. <a class="out" href="https://t.me/strata_support">Напишите в поддержку</a> или на support@stratavpn.cc и укажите номер заказа. Все условия — <a href="help/vozvrat/index.html">в статье о возврате</a>.</p></div></details>
+        <details name="faq"><summary><span>Что будет после окончания подписки?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>VPN перестанет работать, а ссылка сохранится. После продления всё заработает по той же ссылке — настраивать заново не нужно.</p></div></details>
+        <details name="faq"><summary><span>Можно поделиться подпиской?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>Ссылка личная: её не публикуют и не перепродают. Для близких есть тариф Family — у каждого своя ссылка.</p></div></details>
+        <details name="faq"><summary><span>Какие правила у сервиса?</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><ul><li>Соблюдайте законы страны, в которой вы находитесь.</li><li>Без спама, атак на чужие ресурсы и взлома.</li><li>Торренты и другие P2P-сети через серверы Strata запрещены.</li><li>При массовой раздаче или перепродаже ссылки доступ может быть ограничен.</li></ul><p>Полные правила — в боте: <b>Помощь</b> <span class="ar" role="img" aria-label="→"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span> <b>Правила</b>.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="end" aria-labelledby="end-title">
+    <div class="wrap">
+      <p class="mi">Попробовать</p>
+      <h2 class="big" id="end-title">3 дня за 30 ₽</h2>
+      <div class="end-row">
+        <p>Проверьте Strata на своих устройствах: телефон, компьютер, телевизор. Без автосписаний.</p>
+        <div class="cta" style="margin-top:0">
+          <a class="btn" href="https://t.me/strata_vpn_bot?start=src_mirror_footer" target="_blank" rel="noopener">Открыть бота <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span></a>
+          <a class="lnk out" href="https://t.me/strata_support">Вопрос до подключения</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<aside class="dock" id="dock" aria-label="Пробный период" hidden>
+  <p><span class="mi">Пробный период</span><b>3 дня за 30 ₽</b></p>
+  <button class="dock-x" type="button" aria-label="Скрыть карточку">×</button>
+  <a class="btn" href="https://t.me/strata_vpn_bot?start=src_mirror_dock" target="_blank" rel="noopener"><span class="dk-l">Открыть бота</span><span class="dk-s">3 дня за 30 ₽ в боте</span> <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h10.5M9 4l4 4-4 4"/></svg></span></a>
+</aside>
+
+<footer>
+  <div class="wrap mi">
+    <span><span class="cr">©</span>2022–2026 Strata VPN</span>
+    <span aria-hidden="true">US-DE <span data-clock>--:--</span></span>
+    <ul>
+      <li><a class="out" href="https://t.me/strata_vpn_bot?start=src_mirror_footer2" target="_blank" rel="noopener">Бот</a></li>
+      <li><a class="out" href="https://t.me/strata_support">Поддержка</a></li>
+      <li><a href="#top">Наверх <span class="go up" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13.5V3M4 7l4-4 4 4"/></svg></span></a></li>
+    </ul>
+    <ul class="docs" aria-label="Документы">
+      <li><a href="terms/index.html">Пользовательское соглашение</a></li>
+      <li><a href="privacy/index.html">Политика конфиденциальности</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+/* Everything here is progressive: without JS the page is complete and static. */
+(function () {
+  var d = document.documentElement, motion = d.classList.contains("mo");
+  var bar = document.getElementById("bar");
+
+  /* Moscow clock in the footer (Lebedev, MAD, Thirty7, Armur show local time) */
+  var clocks = document.querySelectorAll("[data-clock]");
+  function tick() {
+    try {
+      var t = new Intl.DateTimeFormat("ru-RU", { timeZone: "America/New_York", hour: "2-digit", minute: "2-digit" }).format(new Date());
+      clocks.forEach(function (c) { c.textContent = t; });
+    } catch (e) {}
+  }
+  tick(); setInterval(tick, 20000);
+
+  /* header: hides on the way down, returns on the way up (MAD, NŌTA); tone follows the section under it */
+  /* perf (forced reflow): last starts at 0 instead of reading scrollY while the page is still being built
+     (at that moment the browser has not restored the position yet, so it read 0 anyway) */
+  /* perf (forced reflow, PageSpeed: onScroll 28 ms): no geometry is read on scroll any more.
+     - tone: the section under the header line (34 px) comes from an IntersectionObserver with a 1 px band there;
+     - page height for the % comes from a ResizeObserver on <body>;
+     - scrollY is read in the scroll event, the writes happen in the next animation frame.
+     No first call: the observers report the starting state, and a restored scroll position fires a scroll event. */
+  var tones = document.querySelectorAll("[data-tone]"), last = 0, pct = document.getElementById("pct");
+  var yNow = 0, docH = 0, vhNow2 = 0, toneIO = null, inBand = new Map();
+  function watchTones() {
+    if (toneIO) toneIO.disconnect();
+    toneIO = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { inBand.set(e.target, e.isIntersecting); });
+      var tone = "dark";
+      tones.forEach(function (s) { if (inBand.get(s)) tone = s.getAttribute("data-tone"); });
+      bar.setAttribute("data-tone", tone);
+    }, { rootMargin: "-34px 0px " + (35 - vhNow2) + "px 0px" });
+    tones.forEach(function (s) { toneIO.observe(s); });
+  }
+  /* the viewport height comes from an observer's rootBounds, measured by the browser in its own rendering step
+     (reading innerHeight while the page was being built forced a layout) */
+  function measureVh() {
+    var vp = new IntersectionObserver(function (es) {
+      vp.disconnect();
+      if (es[0].rootBounds) { vhNow2 = es[0].rootBounds.height; watchTones(); paintPct(); }
+    });
+    vp.observe(document.body);
+  }
+  measureVh();
+  var rT = 0;
+  addEventListener("resize", function () { clearTimeout(rT); rT = setTimeout(measureVh, 150); });
+  function paintPct() { if (pct) { var h = docH - vhNow2; pct.textContent = h > 0 ? Math.round(yNow / h * 100) : 0; } }
+  if (window.ResizeObserver) new ResizeObserver(function (es) { docH = es[0].contentRect.height; paintPct(); }).observe(document.body);
+  function onScroll() {
+    var y = yNow;
+    bar.classList.toggle("solid", y > 40);
+    if (Math.abs(y - last) > 6) { bar.classList.toggle("away", y > last && y > 400); last = y; }
+    paintPct();
+  }
+  var q = false;
+  addEventListener("scroll", function () { yNow = scrollY; if (!q) { q = true; requestAnimationFrame(function () { q = false; onScroll(); }); } }, { passive: true });
+
+  /* floating trial card: shown after the hero, hidden over tariffs, the final call and the footer, closable for the session.
+     It never hides the focused element: the page keeps a bottom scroll-padding and the card steps aside on overlap. */
+  (function () {
+    var dock = document.getElementById("dock"); if (!dock) return;
+    var closed = false; try { closed = sessionStorage.getItem("strata-dock") === "off"; } catch (e) {}
+    if (closed) return;
+    dock.hidden = false;
+    var heroEl = document.querySelector(".hero"), avoid = document.querySelectorAll("#how, #devices, #pricing, .end, footer" + (matchMedia("(min-width: 700px)").matches ? ", #privacy, #faq" : "")), yieldFocus = false;
+    function overlaps(r, q) { return !(r.right <= q.left || q.right <= r.left || r.bottom <= q.top || q.bottom <= r.top); }
+    function update() {
+      if (closed) return;
+      var vh = innerHeight, show = heroEl.getBoundingClientRect().bottom < 0;
+      avoid.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < vh && r.bottom > 0) show = false; });
+      /* the sticky manifesto fills the screen with text — the card waits until it is over */
+      var mfEl = document.getElementById("principles");
+      if (mfEl && mfEl.classList.contains("stick")) { var m = mfEl.getBoundingClientRect(); if (m.top < vh && m.bottom > vh * 0.5) show = false; }
+      var a = document.activeElement;
+      yieldFocus = !!a && a !== document.body && a !== document.getElementById("main") && !dock.contains(a) && overlaps(a.getBoundingClientRect(), dock.getBoundingClientRect());
+      if (yieldFocus) show = false;
+      dock.classList.toggle("yield", yieldFocus);
+      dock.classList.toggle("show", show);
+      d.style.scrollPaddingBottom = show ? (dock.offsetHeight + 24) + "px" : "";
+    }
+    document.addEventListener("focusin", update);
+    dock.querySelector(".dock-x").addEventListener("click", function () {
+      closed = true; dock.classList.remove("show"); d.style.scrollPaddingBottom = "";
+      try { sessionStorage.setItem("strata-dock", "off"); } catch (e) {}
+      setTimeout(function () { dock.hidden = true; }, 500);
+      var main = document.getElementById("main"); if (main) { main.setAttribute("tabindex", "-1"); main.focus({ preventScroll: true }); }
+    });
+    var q2 = false;
+    addEventListener("scroll", function () { if (!q2) { q2 = true; requestAnimationFrame(function () { q2 = false; update(); }); } }, { passive: true });
+    addEventListener("resize", update);
+    requestAnimationFrame(function () { setTimeout(update); });
+  })();
+
+  if (!motion) return;
+
+  /* nav links scramble on hover and focus (Lebedev TextScramble, 520–920 ms); the link keeps its accessible name */
+  var CH = "АБВГДЕЖЗИКЛМНОПРСТУФХЦЧШЭЮЯ/";
+  document.querySelectorAll("[data-scr]").forEach(function (a) {
+    var text = a.textContent, run = 0;
+    a.setAttribute("aria-label", text);
+    function go() {
+      var id = ++run, t0 = performance.now(), dur = 520 + Math.random() * 400;
+      (function step(now) {
+        if (id !== run) return;
+        var p = Math.min(1, (now - t0) / dur), out = "";
+        for (var i = 0; i < text.length; i++) out += (i / text.length < p || text[i] === " ") ? text[i] : CH[Math.floor(Math.random() * CH.length)];
+        a.textContent = out;
+        if (p < 1) requestAnimationFrame(step); else a.textContent = text;
+      })(t0);
+    }
+    a.addEventListener("mouseenter", go); a.addEventListener("focus", go);
+  });
+
+  /* first screen: the note types itself in with a scramble (Lebedev TextScramble 520–920 ms, NŌTA scramble-text) */
+  (function () {
+    var el = document.querySelector("[data-scramble]"); if (!el) return;
+    var text = el.textContent, CHS = "АБВГДЕЖЗИКЛМНОПРСТУФХЦЧШЭЮЯ0123456789";
+    var sr = document.createElement("span"); sr.className = "sr"; sr.textContent = text;
+    var vis = document.createElement("span"); vis.setAttribute("aria-hidden", "true");
+    el.textContent = ""; el.appendChild(sr); el.appendChild(vis);
+    var t0 = performance.now() + 850, dur = 800;
+    (function step(now) {
+      var p = Math.max(0, Math.min(1, (now - t0) / dur)), out = "";
+      for (var i = 0; i < text.length; i++) {
+        var c = text[i], at = i / text.length;
+        out += c === " " ? " " : at < p ? c : at < p + 0.18 ? CHS[Math.floor(Math.random() * CHS.length)] : "\u00a0";
+      }
+      vis.textContent = out;
+      if (p < 1) requestAnimationFrame(step); else vis.textContent = text;
+    })(performance.now());
+  })();
+
+  /* desktop pointer: the shield layers lean towards the cursor, smoothed; touch screens skip it */
+  (function () {
+    if (!matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    var heroEl = document.querySelector(".hero"), shield = document.querySelector(".hero-obj"); if (!heroEl || !shield) return;
+    var target = 0, cur = 0, raf = 0;
+    function loop() { cur += (target - cur) * 0.08; shield.style.setProperty("--px", cur.toFixed(3)); if (Math.abs(target - cur) > 0.002) raf = requestAnimationFrame(loop); else raf = 0; }
+    heroEl.addEventListener("pointermove", function (e) { var r = heroEl.getBoundingClientRect(); target = ((e.clientX - r.left) / r.width - 0.5) * 2; if (!raf) raf = requestAnimationFrame(loop); });
+    heroEl.addEventListener("pointerleave", function () { target = 0; if (!raf) raf = requestAnimationFrame(loop); });
+  })();
+
+  /* blocks enter with blur and a short rise (Lebedev page-enter values) */
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".rv").forEach(function (el) {
+    if (!el.style.getPropertyValue("--d") && el.parentElement) {
+      var i = [].indexOf.call(el.parentElement.children, el);
+      if (el.matches(".r,.list li,.faq details")) el.style.setProperty("--d", Math.min(i, 6) * 0.06 + "s");
+    }
+    io.observe(el);
+  });
+  var q3 = false;
+  addEventListener("scroll", function () {
+    if (q3) return; q3 = true;
+    requestAnimationFrame(function () { q3 = false; document.querySelectorAll(".rv:not(.in)").forEach(function (el) { if (el.getBoundingClientRect().bottom < 0) el.classList.add("in"); }); });
+  }, { passive: true });
+
+  /* scroll-linked values with smoothing — native scroll, nothing intercepts the wheel */
+  function clamp(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
+  var hero = document.querySelector(".hero"), obj = document.querySelector(".hero-obj"), big = document.querySelector(".big"), mfTop = 0, vhNow = 0;
+  var fx = [
+    { get: function () { var r = hero.getBoundingClientRect(); return clamp(-r.top / r.height); },
+      set: function (p) { hero.style.setProperty("--hp", p.toFixed(4)); obj.style.setProperty("--sp", (p * 22).toFixed(2)); obj.style.setProperty("--hp", p.toFixed(4)); } },
+    { get: function () { var r = big.getBoundingClientRect(); return clamp((innerHeight - r.top) / (innerHeight * 0.7)); },
+      set: function (p) { big.style.setProperty("--rise", ((1 - p) * 60).toFixed(2)); } }
+  ];
+  fx.forEach(function (f) { f.cur = null; });
+  var running = false;
+  /* perf (forced reflow): every get() (geometry reads) runs before any set() (style writes) in the same frame;
+     the manifesto's top and the viewport height are kept from its get() for its set() */
+  function loop() {
+    var busy = false, targets = fx.map(function (f) { return f.get(); });
+    fx.forEach(function (f, i) {
+      var t = targets[i];
+      if (f.raw || f.cur === null) f.cur = t; else f.cur += (t - f.cur) * 0.12;
+      if (Math.abs(t - f.cur) < 0.001) f.cur = t; else busy = true;
+      if (f.cur !== f.last) { f.set(f.cur); f.last = f.cur; }
+    });
+    running = busy; if (busy) requestAnimationFrame(loop);
+  }
+  function kick() { if (!running) { running = true; requestAnimationFrame(loop); } }
+  addEventListener("scroll", kick, { passive: true }); addEventListener("resize", kick);
+  /* the first pass waits until the first frame is laid out, so its reads find layout ready (no forced reflow) */
+  requestAnimationFrame(function () { setTimeout(kick); });
+})();
+</script>
+<script>
+/* Hero wires: many lines come in from the left (people's devices), gather into the shield and fan out to open points
+   on the right (the internet). Packets of light run along them in the eight strata colours.
+   Canvas 2D, nothing loaded from outside. WCAG 2.2.2: the flow plays 5 s after load, then settles into a still picture;
+   on a computer, moving the pointer over the first screen wakes it for a few seconds. Reduced motion: one still frame. */
+(function () {
+  "use strict";
+  var cv = document.querySelector(".wires"), hero = document.querySelector(".hero"), shield = document.querySelector(".hero-obj");
+  if (!cv || !hero || !shield || !cv.getContext) return;
+  var ctx = cv.getContext("2d");
+  var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
+  var COL = ["#E3FAF4", "#B5F0E2", "#7FE5D0", "#2BD4B4", "#22B89C", "#1B9A83", "#157C6A", "#0F5E51"];
+  var WORDS = ["Шифрование…", "Рукопожатие…", "Маршрут…", "Напрямую…", "Подключено"];
+  var W = 0, H = 0, hx = 0, hy = 0, small = false, wires = [], packets = [], labels = [], blocks = [], seed = 7;
+  var raf = 0, last = 0, clock = 0, energy = still ? 0 : 1, awakeUntil = 0, onScreen = true;
+  var px = 0, py = 0, tpx = 0, tpy = 0;
+
+  function rnd() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+  function bez(a, b, c, d, t) { var u = 1 - t; return u * u * u * a + 3 * u * u * t * b + 3 * u * t * t * c + t * t * t * d; }
+
+  /* perf (forced reflow): setting ctx.font makes the browser resolve the font against the page styles, so it was
+     a style recalculation on every frame; now it is set after each canvas resize (which resets it) and once the web fonts are in */
+  function setFont() { ctx.font = "500 " + (small ? 9 : 10) + "px 'JetBrains Mono', ui-monospace, monospace"; ctx.textBaseline = "middle"; }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(setFont);
+
+  function layout() {
+    /* perf (forced reflow): every geometry read happens before the canvas is resized (resizing invalidates layout) */
+    /* perf (main thread): handing each canvas frame to the screen costs in proportion to its pixels — 1.4 s of 2.7 s
+       on a slow phone. Phones draw the hairline wires at up to 1.5x density instead of 2x: 44 % fewer pixels */
+    var r = hero.getBoundingClientRect(), s = shield.getBoundingClientRect(), dpr = Math.min(r.width < 700 ? 1.5 : 2, devicePixelRatio || 1);
+    /* the wires stay between the top bar and the heading: they fade out before the text so it reads on a clean background */
+    var foot = hero.querySelector(".hero-foot h1"), fy = foot ? foot.getBoundingClientRect().top - r.top - 24 : r.height * 0.7;
+    /* status words must not sit under the big letters */
+    blocks = [].map.call(hero.querySelectorAll(".w, .cap-note"), function (el) { var q = el.getBoundingClientRect(); return [q.left - r.left - 12, q.top - r.top - 14, q.right - r.left + 12, q.bottom - r.top + 14]; });
+    W = r.width; H = r.height; small = W < 700;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    setFont();
+    hx = s.left - r.left + s.width / 2; hy = s.top - r.top + s.height / 2;
+    var keep = packets.length && wires.length === (small ? 44 : 110);
+    seed = 7; wires = []; if (!keep) packets = []; labels = [];
+    var stop = Math.max(0.3, Math.min(1, fy / H));
+    cv.style.webkitMaskImage = cv.style.maskImage = "linear-gradient(#000 0 " + ((stop - 0.12) * 100).toFixed(1) + "%,transparent " + (stop * 100).toFixed(1) + "%)";
+    var n = small ? 44 : 110, top = Math.max(72, hy - H * 0.42), span = Math.max(40, Math.min(H * 0.84, fy - top));
+    for (var i = 0; i < n; i++) {
+      var a = rnd();
+      wires.push({
+        band: Math.min(7, Math.floor(a * 8)),
+        ox: -W * 0.04 + rnd() * W * 0.1, oy: top + a * span,
+        dx: Math.max(hx + 60, W * 0.6) + rnd() * (W * 1.04 - Math.max(hx + 60, W * 0.6)), dy: top + rnd() * span * 0.92,
+        al: 0.08 + rnd() * 0.16, ph: rnd() * 6.283, amp: 5 + rnd() * 12, hit: -9
+      });
+    }
+    var m = keep ? 0 : small ? 16 : 38;
+    for (var j = 0; j < m; j++) packets.push({ w: Math.floor(rnd() * n), s: rnd() * 2, v: 0.16 + rnd() * 0.2 });
+    if (still) { labels.push(label(0, 1)); if (!small) labels.push(label(1, 1)); }
+  }
+
+  function label(k, age) {
+    var text = WORDS[k % WORDS.length], len = text.length * (small ? 5.6 : 6.2), w;
+    for (var tries = 0; tries < 24; tries++) {
+      w = wires[Math.floor(rnd() * wires.length)];
+      var x0 = w.dx + 8, y0 = w.dy - 14, x1 = x0 + len, y1 = w.dy - 2;
+      var near = labels.map(function (o) { var lx = o.w.dx + 8; return [lx - 16, o.w.dy - 30, lx + o.text.length * (small ? 5.6 : 6.2) + 16, o.w.dy + 14]; });
+      var clear = x1 < W - 8 && y0 > 72 && !blocks.concat(near).some(function (b) { return x0 < b[2] && x1 > b[0] && y0 < b[3] && y1 > b[1]; });
+      if (clear) break;
+    }
+    return { w: w, text: text, born: clock - (age ? 1.5 : 0), fixed: !!age };
+  }
+
+  /* control points of the two halves of a wire; they sway slowly and lean towards the pointer */
+  function pts(w) {
+    var sw = Math.sin(clock * 0.35 + w.ph) * w.amp * (0.35 + 0.65 * energy), lean = py * 18;
+    return [
+      w.ox, w.oy, w.ox + (hx - w.ox) * 0.55, w.oy + sw, hx - (hx - w.ox) * 0.22, hy + (w.oy - hy) * 0.12 + lean * 0.3, hx, hy,
+      hx + (w.dx - hx) * 0.22, hy + (w.dy - hy) * 0.12 + lean * 0.3, hx + (w.dx - hx) * 0.55, w.dy - sw + px * 10, w.dx, w.dy
+    ];
+  }
+  function at(p, s) {
+    var o = s < 1 ? 0 : 6, t = s < 1 ? s : s - 1;
+    return [bez(p[o], p[o + 2], p[o + 4], p[o + 6], t), bez(p[o + 1], p[o + 3], p[o + 5], p[o + 7], t)];
+  }
+
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    var P = wires.map(pts);
+    ctx.lineWidth = 1;
+    for (var b = 0; b < 8; b++) {
+      ctx.strokeStyle = COL[b];
+      for (var i = 0; i < wires.length; i++) {
+        var w = wires[i]; if (w.band !== b) continue; var p = P[i];
+        ctx.globalAlpha = w.al;
+        ctx.beginPath(); ctx.moveTo(p[0], p[1]);
+        ctx.bezierCurveTo(p[2], p[3], p[4], p[5], p[6], p[7]);
+        ctx.bezierCurveTo(p[8], p[9], p[10], p[11], p[12], p[13]);
+        ctx.stroke();
+      }
+    }
+    /* open points at the far ends; one lights up when a packet arrives */
+    for (var k = 0; k < wires.length; k++) {
+      var e = wires[k], age = clock - e.hit, glow = age < 0.9 ? 1 - age / 0.9 : 0;
+      ctx.globalAlpha = 0.45 + glow * 0.55; ctx.fillStyle = glow ? COL[1] : COL[2];
+      ctx.beginPath(); ctx.arc(e.dx, e.dy, 1.3 + glow * 2.2, 0, 6.283); ctx.fill();
+    }
+    /* packets with a short tail */
+    for (var q = 0; q < packets.length; q++) {
+      var pk = packets[q], pp = P[pk.w], col = COL[Math.max(0, wires[pk.w].band - 2)];
+      ctx.fillStyle = col;
+      for (var tail = 0; tail < 4; tail++) {
+        var ss = pk.s - tail * 0.012; if (ss < 0) break;
+        var xy = at(pp, ss); ctx.globalAlpha = (0.9 - tail * 0.22) * (0.55 + 0.45 * energy);
+        ctx.beginPath(); ctx.arc(xy[0], xy[1], 1.7 - tail * 0.3, 0, 6.283); ctx.fill();
+      }
+    }
+    /* status words near a few end points: typed in, held, faded (font: setFont, not every frame) */
+    for (var l = 0; l < labels.length; l++) {
+      var lb = labels[l], ag = clock - lb.born, txt = lb.text.toUpperCase();
+      var shown = lb.fixed ? txt.length : Math.min(txt.length, Math.floor(ag / 0.045));
+      var fade = lb.fixed ? 1 : Math.min(1, ag / 0.2) * Math.max(0, Math.min(1, (3.4 - ag) / 0.5)) * Math.min(1, energy * 1.5);
+      if (fade <= 0 || shown <= 0) continue;
+      var x = Math.min(lb.w.dx + 8, W - 8 - txt.length * (small ? 5.6 : 6.2));
+      ctx.globalAlpha = 0.85 * fade; ctx.fillStyle = "#9DBDB4"; ctx.fillText(txt.slice(0, shown), x, lb.w.dy - 8);
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  var drawnAt = 0;
+  function step(now) {
+    var dt = Math.min(0.05, (now - (last || now)) / 1000); last = now; clock += dt;
+    var target = now < awakeUntil ? 1 : 0;
+    energy += (target - energy) * (1 - Math.exp(-dt * (target ? 5 : 3.5)));
+    px += (tpx - px) * 0.06; py += (tpy - py) * 0.06;
+    for (var i = 0; i < packets.length; i++) {
+      var p = packets[i]; p.s += p.v * dt * energy;
+      if (p.s >= 2) { wires[p.w].hit = clock; p.s = 0; p.w = Math.floor(Math.random() * wires.length); }
+    }
+    labels = labels.filter(function (lb) { return lb.fixed || clock - lb.born < 3.4; });
+    if (target && labels.length < (small ? 1 : 3) && Math.random() < dt * 1.2) labels.push(label(Math.floor(Math.random() * WORDS.length)));
+    /* the fade-out tail below 3 % energy is invisible (packets and sway at 3 %), so the loop stops there and
+       draws the still picture once — about 0.5 s of frames less on every wake */
+    var moving = target || energy > 0.03 || Math.abs(tpx - px) > 0.002 || Math.abs(tpy - py) > 0.002;
+    if (!moving) energy = 0;
+    /* phones draw the 2 s opening at 30 frames a second: the slow sway looks the same and the frame cost halves */
+    if (!moving || !small || now - drawnAt >= 30) { draw(); drawnAt = now; }
+    if (moving && onScreen && !document.hidden) raf = requestAnimationFrame(step); else { raf = 0; last = 0; }
+  }
+  function wake(ms) {
+    if (still) return;
+    awakeUntil = Math.max(awakeUntil, performance.now() + ms);
+    if (!raf && onScreen && !document.hidden) raf = requestAnimationFrame(step);
+  }
+
+  /* phones (owner, 08.11.2026): the opening flow runs 1 s instead of 3 s, then settles into the still picture as before —
+     less work for a phone's processor and the first screen stops changing sooner (Speed Index) */
+  function start() { layout(); draw(); wake(small ? 1000 : 3000); }
+  var rs = 0;
+  addEventListener("resize", function () { clearTimeout(rs); rs = setTimeout(function () { var r = hero.getBoundingClientRect(); if (r.width === W && r.height === H) return; layout(); draw(); }, 150); });
+  /* the shield finishes its entrance after ~1.5 s: re-measure so the wires meet it exactly */
+  setTimeout(function () { layout(); draw(); }, 1700);
+  new IntersectionObserver(function (es) { onScreen = es[0].isIntersecting; if (onScreen) wake(0); }).observe(hero);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) wake(0); });
+  if (fine && !still) {
+    hero.addEventListener("pointermove", function (e) {
+      var r = hero.getBoundingClientRect(); tpx = ((e.clientX - r.left) / r.width - 0.5) * 2; tpy = ((e.clientY - r.top) / r.height - 0.5) * 2; wake(3500);
+    });
+    hero.addEventListener("pointerleave", function () { tpx = 0; tpy = 0; wake(0); });
+  }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(start); else start();
+})();
+</script>
+<script>
+/* menu links roll: the word is drawn twice, letter by letter; the link keeps its readable name.
+   Hover in (or keyboard focus) plays the roll once; hover out does nothing; the next hover snaps back and plays again. */
+(function () {
+  var motion = matchMedia("(prefers-reduced-motion: no-preference)");
+  document.querySelectorAll("[data-roll]").forEach(function (a) {
+    var text = a.textContent.trim(), box = document.createElement("span");
+    box.className = "roll"; box.setAttribute("aria-hidden", "true");
+    for (var k = 0; k < 2; k++) {
+      var line = document.createElement("span"); line.className = "rl";
+      for (var i = 0; i < text.length; i++) { var ch = document.createElement("i"); ch.textContent = text[i]; line.appendChild(ch); }
+      box.appendChild(line);
+    }
+    a.setAttribute("aria-label", text); a.textContent = ""; a.appendChild(box);
+    /* letters split into boxes lose the font's kerning (owner, 25.11: uneven gaps); put each pair's kerning back as a margin */
+    (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(function () {
+      var cs = getComputedStyle(a), cx = document.createElement("canvas").getContext("2d"), fs = parseFloat(cs.fontSize);
+      cx.font = cs.fontStyle + " " + cs.fontWeight + " " + fs + "px " + cs.fontFamily;
+      box.querySelectorAll(".rl").forEach(function (l) { for (var i = 1; i < l.children.length; i++) {
+        var p = l.children[i - 1].textContent, c = l.children[i].textContent, kk = cx.measureText(p + c).width - cx.measureText(p).width - cx.measureText(c).width;
+        if (Math.abs(kk) > .05) l.children[i].style.marginLeft = (kk / fs).toFixed(3) + "em"; } });
+    });
+    function play() { if (!motion.matches) return; box.classList.remove("go"); void box.offsetWidth; box.classList.add("go"); }
+    a.addEventListener("mouseenter", play); a.addEventListener("focus", play);
+  });
+})();
+</script>
+<script>
+/* phone menu: a disclosure button for the header links */
+(function () {
+  var bar = document.getElementById("bar"), t = bar && bar.querySelector(".menu-t"), nav = document.getElementById("mnav");
+  if (!t || !nav) return;
+  t.hidden = false;
+  function set(open) {
+    bar.classList.toggle("open", open);
+    t.setAttribute("aria-expanded", open ? "true" : "false");
+    t.textContent = open ? "Закрыть" : "Меню";
+  }
+  t.addEventListener("click", function () { set(!bar.classList.contains("open")); });
+  nav.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && bar.classList.contains("open")) { set(false); t.focus(); } });
+  document.addEventListener("click", function (e) { if (bar.classList.contains("open") && !bar.contains(e.target)) set(false); });
+  var wide = matchMedia("(min-width: 56.0625em)");
+  (wide.addEventListener ? wide.addEventListener.bind(wide, "change") : wide.addListener.bind(wide))(function (m) { if (m.matches) set(false); });
+})();
+/* One open answer at a time: <details name="…"> does it natively (HTML spec, details "name";
+   Chrome/Edge 120, Firefox 130, Safari/iOS 17.2). Older browsers get the same behaviour here. */
+(function () {
+  if (!window.HTMLDetailsElement || "name" in HTMLDetailsElement.prototype) return;
+  document.addEventListener("toggle", function (e) {
+    var d = e.target, g = d.getAttribute && d.getAttribute("name");
+    if (!d.open || !g) return;
+    document.querySelectorAll('details[name="' + g + '"][open]').forEach(function (o) { if (o !== d) o.open = false; });
+  }, true);
+})();
+/* When an answer above closes, the tapped question would slide up, off a phone screen.
+   Keep it where the finger was while the closing animation runs (click also fires on Enter/Space). */
+(function () {
+  document.addEventListener("click", function (e) {
+    var s = e.target.closest && e.target.closest("details[name] > summary");
+    if (!s || s.parentElement.open) return;
+    var y0 = s.getBoundingClientRect().top, t0 = performance.now();
+    (function keep() {
+      var dy = s.getBoundingClientRect().top - y0;
+      if (Math.abs(dy) > 1) window.scrollBy(0, dy);
+      if (performance.now() - t0 < 800) requestAnimationFrame(keep);
+    })();
+  }, true);
+})();
+/* in-page links glide; keyboard focus moves at once (smooth scroll on focus hid the focused link for a moment) */
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey) return;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var id = a.getAttribute("href").slice(1), t = id ? document.getElementById(id) : document.documentElement; if (!t) return;
+  e.preventDefault(); t.scrollIntoView({ behavior: "smooth" }); if (id) history.pushState(null, "", "#" + id);
+  if (id && !t.matches("a,button,input,select,textarea,summary,[tabindex]")) t.setAttribute("tabindex", "-1");
+  if (id) t.focus({ preventScroll: true });
+});
+</script>
+<script>
+/* «Чем Strata отличается»: progress inside its own section picks the rule (v6) */
+(function () {
+  var rules = document.querySelector(".rules"); if (!rules) return;
+  var items = rules.querySelectorAll(".rule"), bars = rules.querySelectorAll(".rules-prog i");
+  var pinned = matchMedia("(min-width: 900px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)"), cur = -1, q = false;
+  function show(i) { if (i === cur) return; cur = i; items.forEach(function (r, k) { r.classList.toggle("on", k === i); r.setAttribute("aria-hidden", k !== i ? "true" : "false"); r.inert = k !== i; }); }
+  function upd() {
+    if (!pinned.matches) { items.forEach(function (r) { r.classList.add("on"); r.removeAttribute("aria-hidden"); r.inert = false; }); cur = -1; return; }
+    var r = rules.getBoundingClientRect(), span = r.height - innerHeight, p = Math.min(1, Math.max(0, -r.top / (span || 1))), n = items.length;
+    bars.forEach(function (b, k) { b.style.setProperty("--f", Math.min(1, Math.max(0, p * n - k)).toFixed(3)); });
+    show(Math.min(n - 1, Math.floor(p * n)));
+  }
+  addEventListener("scroll", function () { if (!q) { q = true; requestAnimationFrame(function () { q = false; upd(); }); } }, { passive: true });
+  pinned.addEventListener("change", upd); upd();
+})();
+</script>
+<script>
+/* «Р»: the phone in «Три шага» shows the screen of the step being read */
+(function () {
+  var how = document.querySelector(".how"); if (!how || !("IntersectionObserver" in window)) return;
+  var steps = how.querySelectorAll(".st"), scr = how.querySelectorAll(".stage .scr"), bars = how.querySelectorAll(".stage-prog i");
+  var cur = 0, seen = false;
+  function play(el) { el.classList.remove("play"); void el.offsetWidth; el.classList.add("play"); }
+  function set(k) {
+    if (k === cur) return; cur = k;
+    steps.forEach(function (s, i) { s.classList.toggle("on", i === k); });
+    scr.forEach(function (s, i) { s.classList.toggle("on", i === k); s.classList.remove("play"); });
+    bars.forEach(function (b, i) { b.classList.toggle("on", i <= k); });
+    if (seen && scr[k]) play(scr[k]);
+  }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) set(+e.target.getAttribute("data-k")); });
+  }, { rootMargin: "-45% 0px -45% 0px" });
+  /* the first screen plays when the phone comes into view, not before */
+  var stage = how.querySelector(".stage");
+  if (stage) new IntersectionObserver(function (es, o) {
+    es.forEach(function (e) { if (e.isIntersecting && e.boundingClientRect.height) { seen = true; play(scr[cur]); o.disconnect(); } });
+  }, { threshold: .6 }).observe(stage);
+  /* phones under each step (narrow screens) play once when two thirds of the phone are on screen */
+  var inl = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("play"); inl.unobserve(e.target); } });
+  }, { threshold: .66 });
+  how.querySelectorAll(".inl .scr").forEach(function (s) { inl.observe(s); });
+  steps.forEach(function (s) { io.observe(s); });
+})();
+</script>
+</body>
+</html>
